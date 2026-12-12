@@ -68,6 +68,10 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## Public X leads
+## Research first reported on X
 
-The From X section queries public Google News RSS search results for X posts and the Hacker News Algolia index for links to @1337isnot1337. The site presents short, unverified excerpts and links. Google News redirects may require a consent screen and X may require sign-in. Neither index guarantees coverage, attribution or timeliness. The filters look for research terms and findings, reject common promotional markers and group similar leads for up to 60 days. No automatic promotion to the research archive occurs.
+Public posts can provide either an article or an additional citation. The automated collector uses links indexed by [Latent Space](https://www.latent.space/feed) and [Hacker News](https://hn.algolia.com/api). It checks up to 20 unprocessed candidate links from the last 45 days per run, prioritizing Cinna Davis. The publisher and post ID must match X’s public oEmbed response. When a post appears truncated or contains shortened links, the collector checks the extended text from FxTwitter against the ID, author handle and visible opening.
+
+A post alone does not qualify. Automated reports require a specific finding and an AI contribution. The usual route compares the author or institution, subject, title terms, date and a complete finding against a linked arXiv preprint. A narrow alternative matches a numbered Erdős claim by Cinna Davis to a single proof in the corresponding GitHub catalogue. Claims with ambiguous, partial or unsupported conditions are withheld. Existing journal entries take precedence when the source matches. Anthropic’s account of the dwarf planet candidate has a specific match rule. Topic and word filters can miss discoveries or pass inaccurate claims. An **Author report** is attributed to the source and has not been validated by AImuseum.
+
+The first Vedamore and hypercube entries were written from the authors’ posts and public research. The Hadwiger article was selected automatically, with a plain-language display title added for the launch. The collector stores full records and additional source references in `data/signals.json`. All published reports use the main journal, archive and RSS. No raw social feed is published. The indexes are incomplete and can lag or change. Individual links may require an X account.

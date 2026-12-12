@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+ <defs>
+  <path id="a" d="M 160,360 a440,298 0 1,1 880,0 a440,298 0 1,1 -880,0"/>
+  <path id="b" d="M 230,360 a370,225 0 1,1 740,0 a370,225 0 1,1 -740,0"/>
+ </defs>
+ <rect width="1200" height="720" fill="#121212"/>
+ <g fill="#fbfaf5" transform="rotate(-20 600 360)" font-family="Georgia,serif">
+  <text font-size="62"><textPath href="#a" textLength="2300">−11062769241414341239970603495681493737981374532130995</textPath></text>
+  <text font-size="48"><textPath href="#b" textLength="1850">−11061733404916469626152098526056073213151599377977031</textPath></text>
+  <ellipse cx="600" cy="360" rx="335" ry="181" stroke="#aaa" fill="none"/>
+ </g>
+ <text x="600" y="410" fill="#f7f7f7" text-anchor="middle" font-family="Georgia,serif" font-size="152">Δ &lt; 0</text>
+</svg>

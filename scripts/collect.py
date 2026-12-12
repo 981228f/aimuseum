@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 import sys
 import tempfile
+import subprocess
 import time
 import unicodedata
 from urllib.error import HTTPError
@@ -71,10 +72,27 @@ def dates(history):
     return found
 
 
-def maths():
-    sha = json.loads(fetch(f"https://api.github.com/repos/{REPO}/commits/main"))["sha"]
+def research_version():
+    try:
+        sha = json.loads(fetch(f"https://api.github.com/repos/{REPO}/commits/main"))["sha"]
+    except HTTPError as err:
+        if err.code not in (403, 429):
+            raise
+        # Public Git transport still works when the anonymous REST allowance runs out.
+        try:
+            sha = subprocess.check_output(
+                ["git", "ls-remote", f"https://github.com/{REPO}.git", "refs/heads/main"],
+                timeout=20, text=True, env={**os.environ, "GIT_TERMINAL_PROMPT": "0"}
+            ).split()[0]
+        except subprocess.SubprocessError as exc:
+            raise ValueError("unable to resolve research repository version") from exc
     if not re.fullmatch("[a-f0-9]{40}", sha):
         raise ValueError("invalid commit")
+    return sha
+
+
+def maths():
+    sha = research_version()
     base = f"https://raw.githubusercontent.com/{REPO}/{sha}"
     readme = fetch(f"{base}/README.md")
     contents = fetch(f"{base}/CONTENTS.md")

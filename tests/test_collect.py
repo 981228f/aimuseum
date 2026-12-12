@@ -127,5 +127,16 @@ class Publication(unittest.TestCase):
             c.sync(c.MATH, [proof(5)], {str(i): proof(i) for i in range(1, 5)}, set(), date.today())
 
 
+class GitReference(unittest.TestCase):
+    def test_read_only_fallback(self):
+        limit = c.HTTPError("https://api.github.com",403,'rate limited',{},None)
+        with patch.object(c,"fetch",side_effect=[limit,OSError("stop after first file")]) as fetch, \
+             patch.object(c.subprocess,'check_output',return_value='c'*40+'\trefs/heads/main') as git:
+            with self.assertRaisesRegex(OSError,'stop after first file'):
+                c.maths()
+            self.assertIn('ls-remote',git.call_args.args[0])
+            self.assertIn('c'*40,fetch.call_args.args[0])
+
+
 if __name__ == "__main__":
     unittest.main()

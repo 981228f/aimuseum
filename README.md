@@ -17,7 +17,7 @@ python3 -m http.server 8038 --directory dist
 
 The journal serves static HTML, CSS, JavaScript and self-hosted fonts. It uses browser storage for saved articles. Source excerpts and abstracts are not original scientific verification.
 
-A public GitHub Actions workflow checks sources at minutes 13 and 43 UTC. Queues can delay or drop scheduled runs. Run **Publish journal** manually to retry. Run both collectors locally with `python3 scripts/signals.py` and `python3 scripts/collect.py`. See [source selection](SOURCES.md). No API keys or model credits required.
+A public GitHub Actions workflow checks sources at minutes 13 and 43 UTC. Queues can delay or drop scheduled runs. Run **Publish journal** manually to retry. Run `python3 scripts/collect.py` first, then `python3 scripts/signals.py` so posts can be matched to the latest research. See [source selection](SOURCES.md). No API keys or model credits required.
 
 Enable GitHub Pages using GitHub Actions. Deploys are serialized, include a run-specific artifact and verify the live HTML against the committed edition. Failed validation prevents deployment. Check the Actions log for feed warnings. If GitHub pauses the schedule after 60 days of inactivity, re-enable the workflow from Actions.
 

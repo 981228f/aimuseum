@@ -1,77 +1,83 @@
 [
   {
-    "title": "Overnight the 6.3 Astra (persistent) swarm solved Erdős problems #66, #584, #611, #791, #819, #840, #1033, and #1035 as well as…",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFaU9Qa3JFSnU4bW5FYkNBbGlIaWh2S2N3YUdYdHgxcWhsRVp1b3JnLUc3T0RYejNNUDJjZnJCMjdSMHQxR2xfRXdzMUE4MGFOd05yVHEyTnZ1bjgwaUZQTUxySGJFdFJfVU1nd09abw?oc=5",
-    "date": "2026-12-12"
+    "id": "vedamore",
+    "title": "A compass correction points to a possible wreck of the Vedamore",
+    "summary": "Two bearings put a sunken ship 18 kilometers apart. Reconstructing magnetic north in 1917 brings them within 1.3 kilometers of each other.",
+    "date": "2026-12-12",
+    "category": "Archaeology",
+    "author": "Rohan Philip",
+    "role": "Philip says GPT-6.3 Astra reconstructed the magnetic field at the time of the sinking and traced the bearings to an unnamed wreck.",
+    "status": "Author report",
+    "url": "https://x.com/byrohanphilip/status/2131592830904918460",
+    "source": "X",
+    "body": [
+      "When the Vedamore sank off Ireland in February 1917, its captain gave two clues to the ship’s position. It was 20 miles south of Bull Rock and 20 miles west of Fastnet. On a modern chart, those directions lead to different places.",
+      "A compass in those waters would have pointed about 19 degrees west of true north. Using that correction and nautical miles, Philip compared the position estimates with 608 surveyed wrecks. Three ways of plotting the bearings all picked the same 140-meter wreck, just over three meters longer than the Vedamore.",
+      "All three estimates rest on the same account. The telegram never specifies which north or which mile the captain meant. An identifying feature or a salvage record tying the ship to that site could settle the question."
+    ],
+    "related": [
+      {
+        "label": "Philip’s calculations and sonar images",
+        "url": "https://github.com/byrohan/Vetamore/tree/4c0c9f41228f1bb76d35c0c925cd0fcc4a3e461d"
+      },
+      {
+        "label": "The 1917 telegram",
+        "url": "https://history.state.gov/historicaldocuments/frus1917Supp01v01/d132"
+      }
+    ]
   },
   {
-    "title": "Erdős #1075 (r = 4) is false. Biggs–Ito’s excess conjecture is true. Erdős #917 (k = 9) is false. Erdős’s perturbed-squares…",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sVkp2V01kLTMxLUhhREdsY1ZlNlpMcExRbF9CMGNiQTMzZFBrQ0lINHhLanJOTGRWN0VoQUlqckhXTjFDS3RpcHdtc0hjTklMNWotc21nUTVlVDROMGxybzFwdHQ?oc=5",
-    "date": "2026-12-11"
+    "id": "hypercube",
+    "title": "A hidden cube in a network with missing links",
+    "summary": "Cinna Davis reports a proof that a dense enough network can lose a fixed fraction of the links at each point and still contain a cube of any dimension.",
+    "date": "2026-12-12",
+    "category": "Mathematics",
+    "author": "Cinna Davis",
+    "role": "Davis credits a group of GPT-6.3 Astra agents with finding the argument for Erdős problem 1035.",
+    "status": "Author report",
+    "url": "https://x.com/1337isnot1337/status/2131797120118116416",
+    "source": "X",
+    "body": [
+      "Label the eight corners of a cube with all the three-digit strings of zeros and ones. Connect two labels whenever they differ in exactly one digit. A fourth digit gives a four-dimensional cube with 16 corners. Each new digit doubles the number of corners.",
+      "Start instead with a network of that many points, each linked to almost every other point. Can you label every point so that all the edges a cube needs are still there? The proposed proof says a single small limit on the fraction of missing neighbors works no matter how many digits you use.",
+      "The author’s audit records finite checks on parts of the argument. Those checks cannot establish a statement for every dimension. At publication the proof was awaiting independent review."
+    ],
+    "related": [
+      {
+        "label": "Erdős problem 1035",
+        "url": "https://www.erdosproblems.com/1035"
+      },
+      {
+        "label": "Proposed proof and author’s audit",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/tree/89f19cae8c658b15fc59b55a3bbe6fb23d64ffea/results/erdos-1035-spanning-hypercube/"
+      }
+    ]
   },
   {
-    "title": "Claude AI discovered a possible dwarf planet hiding in public data in just 5 hours. Which is now known as TESS TNO-2 after the…",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wOUpFeXlTZVhtNlpaNklmNm1lcTFfWURnTWY5VXZVTGUyanpNUTZRc0ZRSG1RWnEwLUpMUEdISk9yOTllMzVLeEFSbDhtYkNWQWhQWF9UcnJ4X296?oc=5",
-    "date": "2026-12-11"
+    "id": "post-2127502796509651115",
+    "title": "Hadwiger's Covering Conjecture in Three Dimensions",
+    "summary": "The authors show that any three-dimensional convex body can be covered by eight smaller copies of itself without rotating them.",
+    "date": "2026-11-30",
+    "category": "Mathematics",
+    "author": "Google Research",
+    "status": "Author report",
+    "url": "https://x.com/GoogleResearch/status/2127502796509651115",
+    "source": "X",
+    "role": "According to Google Research, solvers built on Gemini 4 found a “shadow boundary” that unlocked the proof.",
+    "body": [
+      "The authors show that any three-dimensional convex body can be covered by eight smaller copies of itself without rotating them.",
+      "Aiger and colleagues describe the result in a preprint dated November 24, 2026. The post describes the AI contribution. The preprint alone does not establish independent review."
+    ],
+    "related": [
+      {
+        "label": "Research preprint",
+        "url": "https://arxiv.org/abs/2611.32334"
+      }
+    ]
   },
   {
-    "title": "μ(D) = κ(D) for every D = {a, b, c} Haralambis's three-difference conjecture (1977) is true. open for 49 yrs",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12RUU1RENsZl9VcGxOQUIwYUNyUDR3ai1EamVIR3lGb0l3dnJlbW1GOUtQVkdsamdSbFhlMTl3MHJLZ3NvQm1WbkRjUkNxYktNSU81U0tPcjNmZDdJM0IwSDNjOEs?oc=5",
-    "date": "2026-12-10"
-  },
-  {
-    "title": "p(z) = z⁴ + z² + 1 φ(z) = e^(−z⁴) Csordas–Vishnyakova conjecture (2013) is false",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vWGNNQWtxbXZRUUFEektwMHN6VHNKZElFaXpuUmFxWG1Sdl84R25OQXN0Q3R0amliNjJmcTVHbWJyc0pmQ2JCbWE0cFR5QnlxMENHdGc3M09yRmFsRGJXSHNDTVQ?oc=5",
-    "date": "2026-12-10"
-  },
-  {
-    "title": "Here's some actual progress (of sorts) on Collatz: We've now proved that at least 1 in every 2^(2^(2^33)) integers reaches 1 in…",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuSEZDZV9XYzhWcG84Vmh4akMxRGxvNjM3Vnc2RWR2WEJxNHlDd3l6Y2tkRnBvSHA2d1lrVHZ3NFdNSEJNQkFGdENoZ0JYNVhPd3VXWm44cGlIcTdrN3BIMU9PbzE?oc=5",
-    "date": "2026-12-09"
-  },
-  {
-    "title": "Using GPT-6.2 Astra I just solved another 3 open maths conjectures so the repo is now up to 10 in total I had a bit of spare…",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iRWE2UDFxSldIMnlLV2l1dmZfQWMta0dYYml6WEtWVUtNcW91Y0NzYmV6aXBNR0hKcUk5TTJ0VEIzcEk4eHJQY01NUmpjalRheW5qb0gyUHdRWW5GUHd5MVJB?oc=5",
-    "date": "2026-11-28"
-  },
-  {
-    "title": "Using GPT-6.2 Astra I just solved 3 more open maths conjectures in a couple hours It proved: → Zhi-Wei Sun's Conjecture 4.2 →…",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41QXdoWlRDaGVnTm10cjVqSGNwS2V1elFyNlhEYktISWtrSkFGakpNTm5mU1U1cW85VUhRWU95bmZrdFV0bHhoRThiQ25BUFdmalRTdHlvOU1PbUtmTEdwa3BR?oc=5",
-    "date": "2026-11-27"
-  },
-  {
-    "title": "Erdős was wrong, and his own coauthors called it out in 1987 with the Pomerance–Sárközy’s fluctuation conjecture. i've just…",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92QV9JVXYxTXNBS1RMYlgzR29fSFJ3VVNZVVlxZ0J5ajBlM21GWXBNVHktNTRaQ0ZiWHJQTmFDVDR6LW4tVkxTaTBoS3hCOFlmOGpxUHh6bndTQXd2T3UxSHEzdkk?oc=5",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Caiolo–Ferroni–Hoster conjecture is false",
-    "url": "https://x.com/1337isnot1337/status/2125235237471080565",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Millennium Prize Problems: humans and two labs tied with a score of one ➤ Human: Grigori Perelman proved the Poincaré…",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FVUd6dWZzZ3Z6Yy1zX0dKRXBKYjZpSExtYUp5bmZ5dTJBNXlaY1BYMjVBSHdnYm9uUjFoTUt3b2RkWndNWW1RZFZ1M0h1cGJudTFWZ2t2ajVreEU4WXVnOW05WWxydUk?oc=5",
-    "date": "2026-11-20"
-  },
-  {
-    "title": "2022: with Manjul Bhargava and Ari Shnidman he proved a conjecture of Harold Davenport: a positive proportion of whole numbers…",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TS3lmemRTLS16aGd6d1FhWUVfVGhlZUI3cXQyOHhLRUZ1Y1BNc21jVWUtNlVKeE1CZkRUeE9CaFhoeHJuZDRDR1Y1cnNPQlJJbmFwajJtQnZqdFBtSjdN?oc=5",
-    "date": "2026-11-20"
-  },
-  {
-    "title": "In four years, Levent Alpöge has gone from proving theorems with Manjul Bhargava to working on some of the hardest problems in…",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Mc2lJWkxDQ1hrRExkWDFFMlFWQnVoSzhpQ185WDBHSGZqaW00ekJwZGR6WnMzaEEzU1E2SFhBN01oamJ4YVNoWXRPMjlUYjVFMXNDUjJyYTBaUi1KMV9N?oc=5",
-    "date": "2026-11-20"
-  },
-  {
-    "title": "Just solved two conjectures with 6.2 Astra in 30 minutes Pham’s denominator-degree conjecture (2022) Generalized Bulgarian…",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95YlEyMWFpNExDZFFHak95bV9ENlp6ZXJScU5KQU9YVFJXZzhzTnFZV3JvMk44enBZRkJiQzRucnd6UWpiWTRXUTZzUTQ4cG9aYnZOeG11TDNXekJzT2hZMnBLR3k?oc=5",
-    "date": "2026-11-18"
-  },
-  {
-    "title": "My AI agents found an unmapped Maya site in Mexico, using LiDAR data from a NASA dataset. 72 hours from a random thought on…",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54emRWdmZLUm9VYUFlMXppOW02c1BGSFVNbVJ4b3lsQzdIN2lJQXlmUG9EbE92TDI1WVdIWFV3eUV5NmV1Rkx0U0JMSG1Ua0cxMlByQk9IMjhkOHRvNC0zQjZzUQ?oc=5",
-    "date": "2026-11-10"
+    "story": "dwarf-planet",
+    "label": "Anthropic on X",
+    "url": "https://x.com/AnthropicAI/status/2130380794904317956"
   }
 ]

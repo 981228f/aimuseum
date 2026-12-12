@@ -28,3 +28,25 @@ for path in root.glob('*.html'):
     Audit().feed(html)
 assert ElementTree.parse(root/'feed.xml').findall('.//item')
 print('Internal links, edition, story pages and RSS validated')
+
+# An X post can supply a source or a full report, never a parallel timeline.
+signals = json.loads(Path('data/signals.json').read_text())
+index = json.loads((root/'search.json').read_text())
+journal = (root/'index.html').read_text()
+archive = (root/'archive.html').read_text()
+assert not (root/'signals.html').exists()
+assert all('signals.html' not in path.read_text() for path in root.glob('*.html'))
+for record in signals:
+    if 'story' in record:
+        continue
+    assert record['source']=='X' and record['status']=='Author report'
+    assert record['body'] and record['role'] and record['related']
+    assert urlsplit(record['url']).hostname in ('x.com','twitter.com')
+    assert record['id']+'.html' in journal
+    stories.append(record)
+assert len(index)==len(stories)
+assert {s['id'] for s in stories}=={s['id'] for s in index}
+for item in index:
+    assert (root/item['art']).is_file()
+    assert item['id']+'.html' in archive
+print('Unified archive, source labels, artwork and search index validated')
