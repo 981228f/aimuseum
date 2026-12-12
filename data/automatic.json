@@ -1,0 +1,242 @@
+[
+  {
+    "id": "science-2026-12-quantum-chemistry-informed-ai-bioorthogonal-cycloadditions",
+    "title": "A quantum chemistry-informed model identifies dienes not previously used for bioorthogonal ligation",
+    "summary": "A quantum chemistry-informed model provided transition-state-level energetic analysis of more than one million [4+2] Diels-Alder cycloadditions, allowing screening on predicted reactivity…",
+    "date": "2026-12-10",
+    "category": "Chemistry",
+    "source": "AI Science Tracker",
+    "url": "https://doi.org/10.26434/chemrxiv.15013785/v1",
+    "role": "The model predicted reactivity, distortion energetics and essential properties for more than one million Diels-Alder cycloadditions, and screening on those predictions with a distortion-energetics criterion selected the dienes that were then synthesized and tested.",
+    "status": "Preprint",
+    "body": [
+      "A quantum chemistry-informed model provided transition-state-level energetic analysis of more than one million [4+2] Diels-Alder cycloadditions, allowing screening on predicted reactivity, distortion energetics and essential properties. A selection criterion associating distortion energetics with resistance to competing biological nucleophiles picked out dienes previously unexplored for bioorthogonal ligation from a large pool of low-barrier reactions, including a pyrazinone sharing the heterocyclic core of the antiviral drug favipiravir. A readily synthesized probe derived from these cycloaddends reacts with trans-cyclooctene with an apparent second-order rate constant of 2.75 plus or minus 0.11 per molar per second, is substantially stable under cellular conditions and labels mitochondria in living cells. The abstract does not report how many screened candidates were tested experimentally, and the preprint has not been peer reviewed.",
+      "The abstract does not report how many screened candidates were tested experimentally or how the model compares with other reactivity predictors, and the preprint has not been peer reviewed."
+    ],
+    "related": [
+      {
+        "label": "AI Science Tracker evidence",
+        "url": "https://aisciencetracker.org/share/2026-12-quantum-chemistry-informed-ai-bioorthogonal-cycloadditions.html"
+      }
+    ],
+    "author": "Li et al."
+  },
+  {
+    "id": "science-2026-12-specdeck-agents-nmr-taxane-c7-hydroxylation",
+    "title": "Language-model agents interpret NMR and mass spectra and reveal C-7 hydroxylation of a taxane core",
+    "summary": "Language-model agents in the SpecDeck framework analysed 593 unpublished experimental measurements and linked each claim in their reports to the supporting signals.",
+    "date": "2026-12-08",
+    "category": "Chemistry",
+    "source": "AI Science Tracker",
+    "url": "https://arxiv.org/abs/2612.13505v1",
+    "role": "Language-model agents interpreted raw NMR, LC-MS and other analytical data, proposed structures, followed a tautomeric equilibrium and a reacting mixture, and revised the structure of a taxane from a 2017 thesis; their findings guided the follow-up experiments.",
+    "status": "Preprint",
+    "body": [
+      "Language-model agents in the SpecDeck framework analysed 593 unpublished experimental measurements and linked each claim in their reports to the supporting signals. On 66 samples with NMR data, the authors agreed with 63 structures proposed by the Claude Opus 5.5 agent and 58 proposed by the Astra 6.2 agent, after the agents corrected the expected structure in seven cases. In follow-up experiments, an agent found a fused pyrazole interconverting between two tautomers, and another proposed a reaction network of 50 compounds for a reacting mixture of five compounds, 9 of which were confirmed in control experiments. An agent also revised a taxane structure reported in a 2017 thesis from the 6,13-diol to the 7,13-diol, indicating that an enzyme had hydroxylated the C-7 position present in Taxol; the authors state that C-7 hydroxylation of a sparsely oxygenated taxane core has not previously been reported. The work is a preprint, and the taxane revision rests on reinspection of existing NMR spectra rather than new experiments.",
+      "The Opus 5.5 agent proposed incorrect structures for three of 66 samples, only 9 of 50 proposed species in the reacting mixture were confirmed, and the taxane C-7 hydroxylation was inferred from existing spectra without new synthesis or enzyme experiments. The work is a preprint."
+    ],
+    "related": [
+      {
+        "label": "AI Science Tracker evidence",
+        "url": "https://aisciencetracker.org/share/2026-12-specdeck-agents-nmr-taxane-c7-hydroxylation.html"
+      }
+    ],
+    "author": "Runcie et al."
+  },
+  {
+    "id": "science-2026-12-rfdpoly-de-novo-rna-nucleoprotein-design",
+    "title": "RoseTTAFold diffusion-polymer designs RNA with new folds and protein-nucleic acid assemblies",
+    "summary": "RoseTTAFold diffusion-polymer (RFDpoly), a generative diffusion framework for de novo RNA, DNA and protein design, was used to create diverse and designable RNA structures with new folds.",
+    "date": "2026-12-07",
+    "category": "Biology",
+    "source": "AI Science Tracker",
+    "url": "https://doi.org/10.1038/s41592-026-03340-2",
+    "role": "The generative diffusion framework designed the RNA tertiary structures and protein-nucleic acid assemblies that were then produced and characterized experimentally.",
+    "status": "Peer reviewed",
+    "body": [
+      "RoseTTAFold diffusion-polymer (RFDpoly), a generative diffusion framework for de novo RNA, DNA and protein design, was used to create diverse and designable RNA structures with new folds. The designs were experimentally validated with chemical footprinting (SHAPE-seq) and electron microscopy, and the approach was extended to protein-nucleic acid assemblies, where the crystal structure of one design is nearly identical to the design model. The work shows that structure-based de novo protein design principles extend to nucleic acids. The abstract does not report design success rates.",
+      "The abstract does not report design success rates or how the designed structures behave in cells."
+    ],
+    "related": [
+      {
+        "label": "AI Science Tracker evidence",
+        "url": "https://aisciencetracker.org/share/2026-12-rfdpoly-de-novo-rna-nucleoprotein-design.html"
+      }
+    ],
+    "author": "Favor et al."
+  },
+  {
+    "id": "proof-wang-yang-fuss-narayana",
+    "title": "Wang–Yang's Fuss–Narayana conjecture",
+    "summary": "Proves total nonnegativity of all four Fuss–Narayana triangles and strict total positivity of both squares for every integer parameter at least two.",
+    "date": "2026-11-26",
+    "category": "Mathematics",
+    "author": "Cinna Davis and GPT-6.2 Astra",
+    "role": "The repository credits GPT-6.2 Astra as co-author. It does not assign individual proof steps to the model.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/4480a4d4a64d9e7940429b6200fd5cc80c02d958/results/wang-yang-fuss-narayana/",
+    "body": [
+      "Proves total nonnegativity of all four Fuss–Narayana triangles and strict total positivity of both squares for every integer parameter at least two.",
+      "Lean verification reported by the authors — Complete: all six Fuss–Narayana matrices for every integer parameter at least two. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-gyarfas-planar-degree-repetition",
+    "title": "Gyárfás’s planar degree-repetition problem",
+    "summary": "For every order at least 16, gives a noncollinear rational planar point set in which each number of incident spanned lines occurs at most twice. Two is optimal.",
+    "date": "2026-11-26",
+    "category": "Mathematics",
+    "author": "Cinna Davis and GPT-6.2 Astra",
+    "role": "The repository credits GPT-6.2 Astra as co-author. It does not assign individual proof steps to the model.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/4480a4d4a64d9e7940429b6200fd5cc80c02d958/results/gyarfas-planar-degree-repetition/",
+    "body": [
+      "For every order at least 16, gives a noncollinear rational planar point set in which each number of incident spanned lines occurs at most twice. Two is optimal.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-fiscus-grid-game",
+    "title": "Fiscus–Hurlbert–Myzelev–Pence grid conjecture",
+    "summary": "False. Player 1 can win on the 14-vertex ladder by opening at column two; that single grid refutes the conjecture that Player 2 wins on every even rectangular grid of the stated dimensions.",
+    "date": "2026-11-26",
+    "category": "Mathematics",
+    "author": "Cinna Davis and GPT-6.2 Astra",
+    "role": "The repository credits GPT-6.2 Astra as co-author. It does not assign individual proof steps to the model.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/4480a4d4a64d9e7940429b6200fd5cc80c02d958/results/fiscus-grid-game/",
+    "body": [
+      "False. Player 1 can win on the 14-vertex ladder by opening at column two; that single grid refutes the conjecture that Player 2 wins on every even rectangular grid of the stated dimensions.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-erdos-general-position-pinned-distances",
+    "title": "Erdős’s one-third pinned-distance conjecture",
+    "summary": "The mean pinned count beats one third of the size by a fixed positive proportion under either hypothesis: no three collinear, or no four cocircular.",
+    "date": "2026-11-26",
+    "category": "Mathematics",
+    "author": "Cinna Davis and GPT-6.2 Astra",
+    "role": "The repository credits GPT-6.2 Astra as co-author. It does not assign individual proof steps to the model.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/4480a4d4a64d9e7940429b6200fd5cc80c02d958/results/erdos-general-position-pinned-distances/",
+    "body": [
+      "The mean pinned count beats one third of the size by a fixed positive proportion under either hypothesis: no three collinear, or no four cocircular. The latter allows arbitrary collinearities and answers the remaining one-third question in Problem 654.",
+      "Lean verification reported by the authors — Complete Lean verification. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-alexandersson-transportation",
+    "title": "Alexandersson’s transportation polytope conjecture",
+    "summary": "Full-support transportation polytopes can have Ehrhart numerators with nonreal roots. The displayed family has an unbounded number of nonreal roots.",
+    "date": "2026-11-26",
+    "category": "Mathematics",
+    "author": "Cinna Davis and GPT-6.2 Astra",
+    "role": "The repository credits GPT-6.2 Astra as co-author. It does not assign individual proof steps to the model.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/4480a4d4a64d9e7940429b6200fd5cc80c02d958/results/alexandersson-transportation/",
+    "body": [
+      "Full-support transportation polytopes can have Ehrhart numerators with nonreal roots. The displayed family has an unbounded number of nonreal roots.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "science-2026-11-generative-discovery-of-chemical-reaction-networks",
+    "title": "Generative discovery of chemical reaction networks",
+    "summary": "Version 2 (2026-11-18) reports 1H/13C NMR characterization of four isolated products, including three predicted diarylation structures; version 1 reported earlier family-level…",
+    "date": "2026-11-18",
+    "category": "Chemistry",
+    "source": "AI Science Tracker",
+    "url": "https://arxiv.org/abs/2610.38236v2",
+    "role": "ReactNexus uses a flow-matching transition-state sampler, learned trajectory simulator and Carina reactive MLIP (EquiformerV3) to propose and evaluate reaction paths.",
+    "status": "Preprint",
+    "body": [
+      "Version 2 (2026-11-18) reports 1H/13C NMR characterization of four isolated products, including three predicted diarylation structures; version 1 reported earlier family-level mass-spectrometry evidence. This validates structures, not every proposed reaction path, rate or barrier.",
+      "The isolated products are supported by 1H/13C NMR; this validates structures, not every proposed reaction path, rate or barrier."
+    ],
+    "related": [
+      {
+        "label": "AI Science Tracker evidence",
+        "url": "https://aisciencetracker.org/share/2026-11-generative-discovery-of-chemical-reaction-networks.html"
+      }
+    ],
+    "author": "Han et al."
+  },
+  {
+    "id": "science-2026-11-agentic-ai-fault-tolerant-quantum-circuits",
+    "title": "Agentic AI discovers verifier-checked fault-tolerant quantum circuits",
+    "summary": "An LLM-guided evolutionary search produced circuits for encoded-state preparation, logical gates and code switching across quantum error-correction codes.",
+    "date": "2026-11-13",
+    "category": "Physics",
+    "source": "AI Science Tracker",
+    "url": "https://arxiv.org/abs/2611.18504v1",
+    "role": "An LLM proposes and evolves circuit programs; an exhaustive verifier checks their target operation and modeled fault tolerance.",
+    "status": "Preprint",
+    "body": [
+      "An LLM-guided evolutionary search produced circuits for encoded-state preparation, logical gates and code switching across quantum error-correction codes. An exhaustive verifier checked the stated circuit operations and fault-tolerance criteria. The results are computational constructions; no quantum-hardware demonstration is reported.",
+      "Verification covers the circuit operations and fault events specified by each construction’s modeled circuit-level noise and fault order. The paper reports no hardware implementation."
+    ],
+    "related": [
+      {
+        "label": "AI Science Tracker evidence",
+        "url": "https://aisciencetracker.org/share/2026-11-agentic-ai-fault-tolerant-quantum-circuits.html"
+      }
+    ],
+    "author": "Lahiri et al."
+  }
+]

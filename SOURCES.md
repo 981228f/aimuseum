@@ -1,0 +1,73 @@
+# Where automatic entries come from
+
+AImuseum keeps editor-selected articles in `data/collection.json`. The collector writes a separate `data/automatic.json`. Automatic entries are selected from published records using rules. They have no independent replication or peer review by AImuseum. An empty update is normal.
+
+## Mathematics
+
+[**Solved Conjectures**](https://github.com/1337isnot1337/solved-conjectures), by [Cinna Davis](https://itsdavis.com/) and GPT-6.2 Astra, supplies titles, findings and formalization scope. Each link pins the result directory to a Git commit. The repository [catalogue](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTENTS.md#primary-sources) lists the original conjectures and their authors.
+
+The collector reads the ranked results, catalogue and history at one commit. It requires the completed Lean mark, a catalogue scope beginning with “Complete”, and an unambiguous dated history link. It skips entries with separate contributor credits, pending checks, conditional claims, unresolved scope or unsupported mathematical markup. The date is the earliest linked history entry the parser can date. It can differ from the first proof or the completion of formal verification.
+
+**Formal proof** means the authors report a Lean formalization within the stated scope. AImuseum does not run Lean, check whether a formal statement exactly matches the original conjecture or establish priority. Attribution to GPT-6.2 Astra is at the repository level. The specific division of work can be unknown.
+
+## Scientific papers
+
+Titles, findings, descriptions of the AI contribution and limitations are adapted from **AI Science Tracker, https://aisciencetracker.org/**, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). AImuseum filters the [discovery catalogue](https://github.com/marcello-pichini/ai-science-tracker/blob/main/data/discoveries.json), shortens excerpts, maps fields and publication labels, and adds bylines and paper links. Each automatic paper links to its evidence page. The original publications retain their respective rights.
+
+The collector checks for a source-reviewed paper in astronomy, biology, chemistry, climate, materials or physics. It requires a reported AI contribution, a test, an evidence link and a stated limitation. The tracker's novelty score must reach 4 of 5 and validation must reach 3 of 5. Eligible tests are direct, prospective, independent, replicated or operational. The collector skips benchmark-only evaluations, announcements, model launches and records awaiting source verification. These are rule-based filters and can miss valid work or admit an incorrect claim.
+
+For each new paper, [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) or [DataCite](https://support.datacite.org/docs/api) supplies the byline and confirms the registered identifier and date. An arXiv link points to the matching submission version. These checks establish a bibliographic match. They cannot establish the validity of a result.
+
+- **Peer reviewed** uses the tracker's publication classification and requires a Crossref journal article.
+- **Preprint** requires a registered preprint or dated arXiv submission. The study may change before journal publication.
+
+Some publishers restrict access or charge for full text. AImuseum does not require a subscription or API key to collect metadata.
+
+## Refresh and corrections
+
+Run from the project root using Python 3.10 or newer. No packages are required.
+
+```sh
+python3 -m unittest discover -s tests -p test_collect.py
+python3 scripts/collect.py
+```
+
+To preview a fresh import, use `python3 scripts/collect.py --output /tmp/aimuseum-preview.json` with an unused file name. Subsequent runs read that file as the prior snapshot.
+
+- Each source starts with up to five entries. Later runs add up to three per source, newer than its oldest retained entry. Late additions at or below that cutoff need manual review.
+- Curated entries take precedence on matching IDs, normalized titles, primary URLs and related publication links. Different write-ups of the same finding can escape these checks.
+- The collector checks at most 12 new or changed paper registrations per run. It reuses previously matched bylines for unchanged publication identifiers, dates and statuses. It checks the active catalogues again on every run. Corrections and withdrawals can lag upstream records.
+- A failed source keeps its previous entries while other sources can update. A sudden loss of more than a quarter of one source's records, allowing at least one removal, triggers the same protection. If both sources fail or the entire existing archive would be emptied, the command fails without replacing the file. Inspect workflow warnings for skipped metadata or removals.
+- To correct a result editorially, add a curated entry with the paper or proof link, then run the collector. Report underlying errors to the [math repository](https://github.com/1337isnot1337/solved-conjectures/issues) or [science catalogue](https://github.com/marcello-pichini/ai-science-tracker/issues).
+
+## Solved Conjectures license
+
+The following notice accompanies adapted material from [Solved Conjectures](https://github.com/1337isnot1337/solved-conjectures/blob/main/LICENSE).
+
+```text
+MIT License
+
+Copyright (c) 2026 Repository contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## Public X leads
+
+The From X section queries public Google News RSS search results for X posts and the Hacker News Algolia index for links to @1337isnot1337. The site presents short, unverified excerpts and links. Google News redirects may require a consent screen and X may require sign-in. Neither index guarantees coverage, attribution or timeliness. The filters look for research terms and findings, reject common promotional markers and group similar leads for up to 60 days. No automatic promotion to the research archive occurs.

@@ -1,0 +1,84 @@
+name: Publish journal
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '13,43 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: journal-production
+  cancel-in-progress: false
+jobs:
+  edition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      actions: read
+    outputs:
+      publish: ${{ steps.check.outputs.publish }}
+      edition: ${{ steps.check.outputs.edition }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Refresh independent feeds
+        if: github.event_name != 'push'
+        run: |
+          python3 scripts/signals.py
+          python3 scripts/collect.py
+      - name: Validate and record edition
+        id: check
+        run: |
+          python3 -m unittest discover -s tests
+          git add data/automatic.json data/signals.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update discovery records and X leads'
+          fi
+          export EDITION="$(git rev-parse HEAD)"
+          echo "edition=$EDITION" >> "$GITHUB_OUTPUT"
+          python3 build.py
+          python3 scripts/verify.py
+          git push origin HEAD:main
+          live=$(curl -fsSL --max-time 15 "https://981228f.github.io/aimuseum/version.txt?check=$GITHUB_RUN_ID" || true)
+          if [ "$live" != "$EDITION" ] || [ "$GITHUB_EVENT_NAME" != schedule ]; then
+            echo 'publish=yes' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.check.outputs.publish == 'yes'
+        with:
+          name: journal-${{ github.run_id }}-${{ github.run_attempt }}
+          path: dist
+  publish:
+    needs: edition
+    if: needs.edition.outputs.publish == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+      actions: read
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: pages
+        with:
+          artifact_name: journal-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Verify the deployed edition
+        env:
+          EXPECT: ${{ needs.edition.outputs.edition }}
+          BASE: ${{ steps.pages.outputs.page_url }}
+        run: |
+          for delay in 2 5 10 20 40; do
+            sleep "$delay"
+            if [ "$(curl -fsSL --max-time 12 "${BASE%/}/version.txt?edition=$GITHUB_RUN_ID-$delay")" = "$EXPECT" ] &&
+               curl -fsSL --max-time 12 "${BASE%/}/?edition=$GITHUB_RUN_ID-$delay" -o /tmp/journal &&
+               grep -Fq "data-edition=\"$EXPECT\"" /tmp/journal; then exit 0; fi
+          done
+          exit 1

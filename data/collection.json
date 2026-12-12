@@ -1,0 +1,292 @@
+[
+  {
+    "id": "dwarf-planet",
+    "title": "A dwarf planet candidate in the Milky Way’s glare",
+    "summary": "Nolan Koblischke asked Claude to look for Planet Nine. In under five hours it found a different world in NASA’s archives.",
+    "date": "2026-12-08",
+    "category": "Astronomy",
+    "author": "Nolan Koblischke",
+    "role": "Claude wrote the search software, chose where to look and traced the object across telescope archives.",
+    "status": "Independently verified",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "source": "Anthropic",
+    "body": [
+      "Against the crowded band of the Milky Way, a speck left over after subtracting starlight can look like a distant world. Claude tried up to 25,000 paths through each patch of sky, shifting images from NASA’s TESS telescope along each path and adding them together. A moving object on the right path would grow brighter.",
+      "One dot in a December 2019 image kept turning up. Claude traced it back to 2010. Koblischke then checked a Subaru telescope image that had played no part in calculating the orbit. The dot sat where the calculation predicted.",
+      "An MIT team independently found the same object and called it TESS TNO-2. Its estimated diameter of 700 to 900 kilometers depends on how much sunlight it reflects. The two searches establish that the object is real. Its classification as a dwarf planet remains open."
+    ],
+    "related": [
+      {
+        "label": "The independent MIT search",
+        "url": "https://arxiv.org/abs/2611.18452"
+      }
+    ]
+  },
+  {
+    "id": "two-numbers",
+    "title": "Two 53-digit numbers challenge a conjecture",
+    "summary": "The decisive detail was the minus sign in front of each number. A single example challenges a claim about every matroid.",
+    "date": "2026-11-24",
+    "category": "Mathematics",
+    "author": "Cinna Davis",
+    "role": "Davis credits GPT-6.2 Astra as co-author. The public research log records the search for counterexamples through Codex.",
+    "status": "Evidence published",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/main/results/caiolo-ferroni-hoster/",
+    "source": "Cinna Davis on GitHub",
+    "body": [
+      "A matroid records which combinations of things are independent, much as a set of arrows can point in independent directions. Giovanni Caiolo, Luis Ferroni and Elena Hoster conjectured that all the roots of a particular polynomial attached to any matroid lie on the real number line.",
+      "Davis published a construction that turns the question into a familiar test from algebra. A negative discriminant means a quadratic has no real roots. For the case labeled q = 17, the tests for the conjecture and a companion claim each produced a negative integer 53 digits long.",
+      "A separate calculation at Vibe Math Lab reproduced both numbers. The authors also report that Lean, a proof checker, verified the full family of counterexamples. The proof has yet to undergo peer review."
+    ],
+    "related": [
+      {
+        "label": "Cinna Davis on X",
+        "url": "https://x.com/1337isnot1337/status/2125235237471080565"
+      },
+      {
+        "label": "The two numbers and research log",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/issues/111"
+      },
+      {
+        "label": "The original conjecture",
+        "url": "https://arxiv.org/abs/2605.28474"
+      },
+      {
+        "label": "Independent arithmetic check",
+        "url": "https://vibemathlab.com/news/caiolo-ferroni-hoster-conjecture-disproved-2026-11"
+      }
+    ]
+  },
+  {
+    "id": "buried-scroll",
+    "title": "A scroll from Herculaneum, read to the end",
+    "summary": "Nine scholars checked a text recovered from a roll of charred papyrus. The fragile layers stayed curled together throughout the reading.",
+    "date": "2026-11-23",
+    "category": "Archaeology",
+    "author": "Giorgio Angelotti and colleagues",
+    "role": "Machine learning helped trace and digitally flatten layers of papyrus in three-dimensional X-ray scans.",
+    "status": "Evidence published",
+    "url": "https://arxiv.org/abs/2606.29085",
+    "source": "arXiv",
+    "body": [
+      "An earlier attempt to unroll a Herculaneum papyrus left a piece still tightly wound. In a revised preprint, researchers report reading the entire surviving writing surface of that piece, catalogued as PHerc. 1667.",
+      "X-rays captured the coils in three dimensions. Software helped follow the writing surface through the volume and lay it out flat on screen. Nine papyrus specialists transcribed the text and checked one another’s readings.",
+      "The team also examined two other scrolls. On one, PHerc. 139, traces of the title and author pointed to a specific work, Book 8 of On Gods by the philosopher Philodemus."
+    ]
+  },
+  {
+    "id": "whale-birth",
+    "title": "Sperm whales took turns lifting a newborn",
+    "summary": "Two family lines that usually kept apart while feeding came together around a calf. Drone footage revealed how they shared the work.",
+    "date": "2026-03-26",
+    "category": "Biology",
+    "author": "Alaa Maalouf and colleagues",
+    "role": "Computer vision helped researchers track individual whales in drone footage and map their interactions.",
+    "status": "Evidence published",
+    "url": "https://www.science.org/doi/10.1126/science.ady9280",
+    "source": "Science",
+    "body": [
+      "From above, researchers watched a group of Caribbean sperm whales gather around a birth. The group included two maternal lines whose members had previously been seen foraging separately.",
+      "The researchers tracked how the whales turned and moved relative to one another. A female relative appeared to lead the assistance. Once the calf arrived, members of both lines took turns helping lift it.",
+      "The footage documents one birth in extraordinary detail. How often unrelated whales help at other births is still an open question."
+    ],
+    "related": [
+      {
+        "label": "Open research summary",
+        "url": "https://www.networkscienceinstitute.org/publications/cooperation-by-non-kin-during-birth-underpins-sperm-whale-social-complexity"
+      }
+    ]
+  },
+  {
+    "id": "hubble-oddities",
+    "title": "Hubble’s archive held 800 overlooked oddities",
+    "summary": "Galaxies trailing streamers of stars, rings and arcs of bent light emerged from a search through nearly 100 million image cutouts.",
+    "date": "2026-01-27",
+    "category": "Astronomy",
+    "author": "David O’Ryan and Pablo Gómez",
+    "role": "A neural network ranked small sections of Hubble images by how unusual they looked.",
+    "status": "Evidence published",
+    "url": "https://esahubble.org/news/heic2603/",
+    "source": "ESA/Hubble",
+    "body": [
+      "A pair of galaxies caught in a collision can pull long tails of stars and gas from one another. Elsewhere a smooth arc of light can mark a faraway galaxy whose image has bent around something massive in the foreground. Both shapes are easy to miss in a crowded photograph.",
+      "After a two-and-a-half-day computer search, David O’Ryan and Pablo Gómez inspected the most promising images by eye. They identified more than 1,300 unusual objects, over 800 of them previously absent from the scientific literature.",
+      "Their finds included 417 merging or interacting galaxies and 138 possible gravitational lenses. Those arcs still need follow-up to confirm what bent the light."
+    ],
+    "related": [
+      {
+        "label": "The research paper",
+        "url": "https://arxiv.org/abs/2505.03508"
+      }
+    ]
+  },
+  {
+    "id": "hidden-quakes",
+    "title": "Tiny earthquakes traced two faults beneath an Italian town",
+    "summary": "A second look at seismic records near Naples turned 12,000 recorded quakes into more than 54,000. Together they drew a map underground.",
+    "date": "2025-09-04",
+    "category": "Geology",
+    "author": "Xing Tan and colleagues",
+    "role": "Machine learning helped locate faint earthquakes in continuous recordings from a network of seismic stations.",
+    "status": "Evidence published",
+    "url": "https://www.science.org/doi/10.1126/science.adw9038",
+    "source": "Science",
+    "body": [
+      "Under Pozzuoli, a town on the volcanic caldera of Campi Flegrei, two faults converge. Researchers could see their outlines once they plotted tens of thousands of small earthquakes missed in earlier counts.",
+      "The team reanalyzed recordings from January 2022 through March 2025. The extra points also revealed a remarkably narrow band of seismic activity along a ring of faults around the caldera.",
+      "Knowing how far a fault extends helps scientists estimate the size of an earthquake it might produce. The map cannot tell residents when the next one will strike."
+    ],
+    "related": [
+      {
+        "label": "Stanford’s map and field report",
+        "url": "https://news.stanford.edu/stories/2025/09/ai-model-reveals-hidden-earthquake-swarms-and-faults-italys-campi-flegrei"
+      },
+      {
+        "label": "Open abstract on PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40906779/"
+      }
+    ]
+  },
+  {
+    "id": "nazca",
+    "title": "303 more figures in the Nazca desert",
+    "summary": "It took nearly a century to find 430 figures. Six months of fieldwork in Peru added hundreds more, many close enough to see from ancient trails.",
+    "date": "2024-09-23",
+    "category": "Archaeology",
+    "author": "Masato Sakai and colleagues",
+    "role": "An image classifier flagged possible figures in aerial photographs for archaeologists to inspect on the ground.",
+    "status": "Evidence published",
+    "url": "https://www.pnas.org/doi/10.1073/pnas.2407652121",
+    "source": "PNAS",
+    "body": [
+      "The giant animal outlines on the Nazca plain are famous from the air. The smaller figures are harder to spot. Many depict people or domesticated animals, and weathering can leave them barely distinct from the surrounding desert.",
+      "Of the 303 figures the survey confirmed, the software had singled out 178. The researchers found another 125 that the system had never flagged individually.",
+      "The smaller relief figures averaged just 43 meters from old trails. The team suggests that people walking in small groups may have been their intended audience."
+    ],
+    "related": [
+      {
+        "label": "Open full text and photographs",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/"
+      }
+    ]
+  },
+  {
+    "id": "elephant-names",
+    "title": "Elephants hear who a call is for",
+    "summary": "Elephants answered sooner when they heard a rumble directed at them than when the same caller had been addressing someone else.",
+    "date": "2024-06-10",
+    "category": "Biology",
+    "author": "Michael A. Pardo and colleagues",
+    "role": "A classifier tested whether sound alone could predict which elephant a rumble addressed.",
+    "status": "Evidence published",
+    "url": "https://www.nature.com/articles/s41559-024-02420-w",
+    "source": "Nature Ecology & Evolution",
+    "body": [
+      "An elephant’s voice carries clues about who is speaking. Researchers working with wild African elephants asked whether a call also contains clues about who is supposed to listen.",
+      "A model could predict the recipient better than chance, even when the call sounded little like the recipient’s own voice. Then the researchers tested the elephants themselves. They answered sooner and more often when they heard recordings originally directed at them.",
+      "That is evidence for something resembling names. The study leaves open exactly which part of a rumble carries the address."
+    ],
+    "related": [
+      {
+        "label": "Authors’ correction to playback data",
+        "url": "https://www.nature.com/articles/s41559-025-02823-3"
+      },
+      {
+        "label": "Open abstract on PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38858512/"
+      }
+    ]
+  },
+  {
+    "id": "dark-fleets",
+    "title": "The fishing fleet missing from public maps",
+    "summary": "Satellite images revealed industrial fishing vessels that left no trace in public tracking records. They made up roughly three quarters of the fleet.",
+    "date": "2024-01-03",
+    "category": "Oceanography",
+    "author": "Fernando S. Paolo and colleagues",
+    "role": "Deep learning helped detect ships in satellite images and distinguish likely fishing vessels from other traffic.",
+    "status": "Evidence published",
+    "url": "https://www.nature.com/articles/s41586-023-06825-8",
+    "source": "Nature",
+    "body": [
+      "A ship can appear as a bright spot on a radar image even when its position is missing from public tracking data. Researchers matched satellite observations of coastal waters from 2017 to 2021 against records of vessel movements.",
+      "After classifying the unmatched ships, the team estimated that 72 to 76 percent of industrial fishing vessels worldwide were absent from public tracking systems. Much of that activity was around South Asia, Southeast Asia and Africa.",
+      "A missing track on its own tells us little about a crew’s intentions. What the comparison reveals is how much fishing activity a map built solely from public position reports can miss."
+    ],
+    "related": [
+      {
+        "label": "Explore Global Fishing Watch’s maps",
+        "url": "https://globalfishingwatch.org/mapping-human-activity-at-sea-from-space/"
+      }
+    ]
+  },
+  {
+    "id": "faster-sort",
+    "title": "A faster way to sort three numbers",
+    "summary": "A shortcut in the instructions a processor executes made its way into a widely used C++ library. It also saves time on much longer lists.",
+    "date": "2023-06-07",
+    "category": "Computing",
+    "author": "Daniel J. Mankowitz and colleagues",
+    "role": "AlphaDev used reinforcement learning to build and time sorting routines one processor instruction at a time.",
+    "status": "Evidence published",
+    "url": "https://www.nature.com/articles/s41586-023-06004-9",
+    "source": "Nature",
+    "body": [
+      "Sorting three numbers takes so little time that a faster method might seem pointless. But programs that sort long lists often break them into smaller groups. The same tiny routine can run over and over.",
+      "Researchers let a computer build instructions from scratch. For a three-item sort, they could test every possible ordering of the inputs after each change. A successful routine had to get them all right and beat the previous time.",
+      "The team translated its discoveries into C++ for the LLVM standard library. The largest gains came on short sequences. Even on lists of more than 250,000 items, the team measured a speedup of about 1.7 percent."
+    ],
+    "related": [
+      {
+        "label": "The team’s illustrated explanation",
+        "url": "https://deepmind.google/blog/alphadev-discovers-faster-sorting-algorithms/"
+      }
+    ]
+  },
+  {
+    "id": "robot-lab",
+    "title": "A better battery liquid with less salt",
+    "summary": "A robot tested 140 mixtures in 40 hours. The winning formula challenged a familiar rule of thumb about how much salt to dissolve in water.",
+    "date": "2020-12-23",
+    "category": "Chemistry",
+    "author": "Adarsh Dave and colleagues",
+    "role": "A machine learning algorithm chose each mixture to test using measurements from the previous experiments.",
+    "status": "Evidence published",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2666386420302861",
+    "source": "Cell Reports Physical Science",
+    "body": [
+      "One way to widen the voltage range over which a water-based battery liquid stays stable is to pack it with dissolved salt. A robot looking for an improved formula found a surprise in a less concentrated mixture.",
+      "With each round of measurements, the software updated its estimate of which recipes were worth trying. After 40 hours it had settled on a mixture of sodium salts that stayed stable across a wider voltage range than the benchmark despite containing less salt.",
+      "The experiment measured a property of the liquid. How long a battery made with it would last is a separate question."
+    ],
+    "related": [
+      {
+        "label": "Open preprint",
+        "url": "https://arxiv.org/abs/2001.09938"
+      }
+    ]
+  },
+  {
+    "id": "eight-planets",
+    "title": "An eighth planet around Kepler-90",
+    "summary": "A faint dip in starlight every 14.4 days gave one star as many known planets as our Sun. Its entire known system fits inside roughly one Earth orbit.",
+    "date": "2017-12-14",
+    "category": "Astronomy",
+    "author": "Christopher Shallue and Andrew Vanderburg",
+    "role": "A neural network ranked faint dips in starlight by how closely they resembled a planet crossing its star.",
+    "status": "Evidence published",
+    "url": "https://www.nasa.gov/news-release/artificial-intelligence-nasa-data-used-to-discover-eighth-planet-circling-distant-star/",
+    "source": "NASA",
+    "body": [
+      "Where should you look for a planet everyone else missed? Christopher Shallue and Andrew Vanderburg started with the stars already known to have several. They searched 670 such systems in data from NASA’s Kepler telescope.",
+      "A neural network trained on 15,000 previously examined signals picked out a small, repeating dip at Kepler-90. The researchers statistically validated it as a planet about 30 percent larger than Earth. Its year lasts just 14.4 Earth days.",
+      "The eighth known planet brought Kepler-90 level with our solar system by count in 2017. The spacing is strikingly different. Even the outermost of those eight circles its star at roughly Earth’s distance from the Sun."
+    ],
+    "related": [
+      {
+        "label": "The discovery paper",
+        "url": "https://arxiv.org/abs/1712.05044"
+      }
+    ]
+  }
+]
