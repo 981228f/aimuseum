@@ -86,6 +86,51 @@
     el('#tour').title = 'Play a guided tour';
     el('#tour').classList.remove('playing');
   }
+  function setCopySize(node, story) {
+    node.classList.toggle('long', story.title.length > 34);
+    node.classList.toggle('very-long', story.title.length > 73);
+  }
+
+  // Reserve the tallest title and summary at this width. Measure in a single
+  // layout pass, never while the reader is stepping through discoveries.
+  const facts = el('.facts');
+  let measuredWidth;
+  function reserveSpace() {
+    const width = facts.getBoundingClientRect().width;
+    if (!width) return;
+    measuredWidth = width;
+    const probe = document.createElement('div');
+    probe.className = 'facts';
+    probe.style.cssText = 'position:absolute;visibility:hidden;inset:0 auto auto 0;contain:strict';
+    probe.style.width = width + 'px';
+    probe.inert = true;
+    for (const story of records) {
+      const item = document.createElement('div');
+      setCopySize(item,story);
+      const title = document.createElement('h1');
+      const summary = document.createElement('p');
+      title.textContent = story.title;
+      summary.textContent = story.summary;
+      item.append(title,summary);
+      probe.append(item);
+    }
+    facts.parentNode.append(probe);
+    const tallest = selector => Math.ceil(Math.max(...Array.from(
+      probe.querySelectorAll(selector), node => node.getBoundingClientRect().height)));
+    const titleHeight = tallest('h1');
+    const summaryHeight = tallest('p');
+    probe.remove();
+    facts.style.setProperty('--title-height', titleHeight+'px');
+    facts.style.setProperty('--summary-height', summaryHeight+'px');
+  }
+  reserveSpace();
+  document.fonts.ready.then(reserveSpace);
+  if ('ResizeObserver' in window) {
+    new ResizeObserver(([entry]) => {
+      if (entry.contentRect.width !== measuredWidth) reserveSpace();
+    }).observe(facts);
+  }
+  addEventListener('resize', reserveSpace);
   function select(index, auto=false) {
     if (!auto) stopTour();
     const next = (index + records.length) % records.length;
@@ -101,8 +146,7 @@
     el('#when').dateTime = story.date;
     el('#dek').textContent = story.summary;
     el('#count').textContent = String(current+1).padStart(2,'0');
-    root.classList.toggle('long', story.title.length > 46);
-    root.classList.toggle('very-long', story.title.length > 73);
+    setCopySize(facts, story);
     if (full) {
       time.value = current;
       time.setAttribute('aria-valuetext',day+' · '+story.title);
@@ -120,7 +164,7 @@
       canvas.style.backgroundImage = 'url("'+(art?.getAttribute('src')||story.art)+'")';
     }
     if (!stopped && previous !== -1 && !reduced.matches) {
-      el('.facts').animate([{opacity:.15,transform:'translateY(13px)'},{opacity:1,transform:'none'}],
+      facts.animate([{opacity:.35},{opacity:1}],
         {duration:490,easing:'cubic-bezier(.16,.76,.2,1)'});
     }
     ring();

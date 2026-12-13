@@ -58,9 +58,9 @@
 .whole .model{left:40%;width:59%}
 .whole .gesture{left:50%}
 .whole .controls,.whole .instruments{right:5%}
-.whole h1{font-size:clamp(58px,min(6vw,10vh),107px);max-width:none}
-.whole.long h1{font-size:clamp(50px,4.3vw,80px)}
-.whole.very-long h1{font-size:clamp(44px,3.7vw,64px)}
+.whole h1{font-size:clamp(58px,min(6vw,10svh),107px);max-width:none}
+.whole .long h1{font-size:clamp(50px,4.3vw,80px)}
+.whole .very-long h1{font-size:clamp(44px,3.7vw,64px)}
 .whole .facts p{max-width:30em}
 .whole .enter{gap:12px}
 .whole #share{height:46px;width:46px}
@@ -85,7 +85,7 @@
   .model,.whole .model{left:44%;width:56%}
   .whole .story-panel,.story-panel{width:48%}
   .cover h1,.whole h1{font-size:clamp(48px,6.6vw,64px)}
-  .whole.long h1,.whole.very-long h1{font-size:42px}
+  .whole .long h1,.whole .very-long h1{font-size:42px}
   .gesture{left:36%;bottom:8%}
   .whole .gesture{left:34%}
   .enter{gap:14px}.enter .read{gap:8px;padding:13px 16px;font-size:13px}
@@ -96,8 +96,8 @@
   .stage,.whole .stage{display:block;min-height:0}
   .model,.whole .model{position:relative;left:auto;width:100%;height:clamp(265px,74vw,385px)}
   .story-panel,.whole .story-panel{width:100%;padding:8px 6% 24px}
-  .exhibit h1,.whole.long h1,.whole.very-long h1{font-size:clamp(44px,11vw,61px);max-width:12em;margin:14px 0 12px}
-  .whole.long h1,.whole.very-long h1{font-size:clamp(35px,8.7vw,46px)}
+  .exhibit h1,.whole .long h1,.whole .very-long h1{font-size:clamp(44px,11vw,61px);max-width:12em;margin:14px 0 12px}
+  .whole .long h1,.whole .very-long h1{font-size:clamp(35px,8.7vw,46px)}
   .exhibit .facts p{max-width:100%;font-size:14px;line-height:1.5}
   .exhibit .eyebrow{font-size:10px;gap:9px}
   .instruments,.whole .instruments{top:14px;right:14px;gap:6px}
@@ -149,3 +149,9 @@
 #sound[aria-pressed=true]{background:white;color:#111}
 .whole #tour.playing svg{display:none}
 .whole #tour.playing::before{content:"";height:10px;width:10px;background:currentColor}
+
+.exhibit .facts h1{min-height:var(--title-height,0)}
+.exhibit .facts p{min-height:var(--summary-height,0)}
+@media(min-width:741px){
+  .whole .story-panel{padding-block:20px}
+}
