@@ -278,7 +278,7 @@ def collect(output, collection=DATA / "collection.json"):
     if output.resolve() == collection.resolve():
         raise ValueError("output would overwrite the curated collection")
     seen = set()
-    for row in read(collection):
+    for row in read(collection) + read(collection.with_name("origins.json")):
         seen.update(identities(row))
         seen.update(canonical(link["url"]) for link in (row.get("related") or []))
     current = read(output)

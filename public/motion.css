@@ -1,39 +1,7 @@
 :root { --settle:cubic-bezier(.2,.75,.2,1); }
-.hero { touch-action:pan-y pinch-zoom; isolation:isolate; }
-.slide { position:relative; isolation:isolate; animation:none; }
-.slide::after { content:""; position:absolute; inset:0; z-index:-2; pointer-events:none; }
-.slide::before { z-index:-1; }
 .controls { z-index:2; }
 
 @media (prefers-reduced-motion:no-preference) {
-  /* Keep the artwork in its own layer so the type stays sharp as the sky moves. */
-  .slide::after {
-    background-color:#090909;
-    translate:var(--offset,0 0);
-    transition:translate .8s var(--settle);
-    animation:approach 1.6s var(--settle), drift 16s ease-in-out infinite alternate;
-  }
-  .hero.offscreen .slide::after { animation-play-state:paused; }
-  .slide > * { animation:arrive .7s var(--settle) backwards; }
-  .slide h1 { animation-delay:65ms; }
-  .slide p { animation-delay:115ms; }
-  .slide .read { animation-delay:165ms; }
-  .star { animation:turn 1.2s var(--settle); }
-
-  .hero.has-moved .slide:not([hidden]) { z-index:1; }
-  .hero.has-moved .slide:not([hidden])::after {
-    animation:crossfade 520ms ease, approach 1.2s var(--settle), drift 16s ease-in-out infinite alternate;
-  }
-  .hero.has-moved .slide:not([hidden]) > * { animation-name:advance; }
-  .slide.departing[hidden] {
-    display:flex!important;
-    position:absolute;
-    inset:0;
-    pointer-events:none;
-    animation:depart 540ms linear;
-  }
-  .slide.departing > * { animation:retreat 165ms ease-out forwards; }
-
   .revealed { animation:lift .64s var(--settle) var(--delay) backwards; }
   #toast:not(:empty) { animation:notify .32s var(--settle); }
   button, .tools a, .read, .views select, nav a {
@@ -54,23 +22,5 @@
   }
 }
 
-@keyframes approach {
-  from { transform:translateX(calc(var(--direction,0) * 2%)) scale(1.085); }
-  to { transform:none; }
-}
-@keyframes drift {
-  from { scale:1.016; }
-  to { scale:1.055; }
-}
-@keyframes turn { from { transform:rotate(-65deg); } }
-@keyframes arrive { from { opacity:.55; transform:translateY(14px); } }
-@keyframes crossfade { from { opacity:0; } }
-@keyframes advance {
-  from { opacity:0; transform:translateX(calc(var(--direction) * 24px)); }
-}
-@keyframes retreat {
-  to { opacity:0; transform:translateX(calc(var(--direction) * -18px)); }
-}
-@keyframes depart { to { opacity:.3; } }
 @keyframes lift { from { opacity:.55; transform:translateY(18px); } }
 @keyframes notify { from { opacity:.55; translate:0 8px; } }

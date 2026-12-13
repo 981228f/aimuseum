@@ -1,0 +1,222 @@
+[
+  {
+    "id": "biotwang",
+    "title": "A metallic whale call follows the seasons",
+    "summary": "Recordings from across the North Pacific revealed where and when Bryde’s whales make a peculiar sound known as the Biotwang.",
+    "date": "2024-09-18",
+    "category": "Oceanography",
+    "author": "Ann N. Allen and colleagues",
+    "role": "Researchers marked examples by hand. A neural network learned to pick out the five-part call in years of recordings from instruments on the seafloor. Sightings at sea established which whale made the sound.",
+    "status": "Peer reviewed",
+    "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1394695/full",
+    "source": "Frontiers in Marine Science",
+    "body": [
+      "The sound begins with a low rumble and ends three and a half seconds later with a metallic twang. Underwater gliders recorded it near Guam in 2014 and 2015. The recordings alone could not identify the animal making it.",
+      "During a 2018 survey, scientists dropped listening devices into the water near whales they could identify by sight. They heard the Biotwang during nine of ten encounters with Bryde’s whales.",
+      "A much larger collection of recordings revealed a seasonal pattern around the Mariana Islands and farther east at Wake Island. Calls picked up between July and November. The recordings tell us when the whales called there. A quiet month leaves two possibilities. The whales may have moved on or simply stayed silent."
+    ]
+  },
+  {
+    "id": "nuclear-pore",
+    "title": "How a gateway to the cell nucleus opens wider",
+    "summary": "Researchers mapped more than 90% of the protein framework of a human nuclear pore and traced how its parts shift as it widens.",
+    "date": "2022-06-10",
+    "category": "Biology",
+    "author": "Shyamal Mosalaganti and colleagues",
+    "role": "AlphaFold2 predicted the shapes of proteins and how some fit together. The team checked predictions against experimental structures and positioned the pieces using electron microscopy.",
+    "status": "Peer reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35679397/",
+    "source": "Science",
+    "body": [
+      "A double membrane wraps around the DNA in a human cell nucleus. Where the two layers meet around an opening, a ring of proteins controls traffic through it. The opening can change width.",
+      "Researchers captured three-dimensional images of pores in both narrow and wide states. The images showed the outline of the assembly. To work out which proteins went where, the team fitted detailed models of the individual pieces into each view.",
+      "The reconstruction roughly doubled the share of the framework scientists could place. It revealed where flexible proteins fasten to the ring and how the framework sits in the membrane. In simulations, the ring kept the opening from shrinking too far when the membrane went slack."
+    ],
+    "related": [
+      {
+        "label": "The two pore shapes, side by side",
+        "url": "https://www.embl.org/news/science/puzzling-out-the-structure-of-a-molecular-giant/"
+      }
+    ]
+  },
+  {
+    "id": "knot-signature",
+    "title": "A clue to a knot’s signature in the space around it",
+    "summary": "A pattern spotted by a neural network led mathematicians to prove a connection between a knot’s algebra and the geometry of the space around it.",
+    "date": "2021-12-01",
+    "category": "Mathematics",
+    "author": "Alex Davies and colleagues",
+    "role": "A neural network learned to predict the signature from geometric measurements. By checking which inputs most influenced its predictions, the researchers narrowed the search for a mathematical explanation.",
+    "status": "Peer reviewed",
+    "url": "https://www.nature.com/articles/s41586-021-04086-x",
+    "source": "Nature",
+    "body": [
+      "Tie a knot in a piece of string and join its ends. Draw the knot on paper and you can use algebra to calculate an integer called its signature. Bend or stretch the loop without passing it through itself and the number stays the same.",
+      "Now imagine removing the string and studying the space it leaves behind. For a large family called hyperbolic knots, that space has a distinctive geometry. Measurements close to the missing string turned out to be particularly good clues to the signature.",
+      "The researchers combined those measurements into a new quantity they called the natural slope. They proved a limit on how far it can lie from twice the signature. The limit depends on the geometry of the surrounding space."
+    ],
+    "related": [
+      {
+        "label": "The mathematical proof",
+        "url": "https://arxiv.org/abs/2111.15323"
+      },
+      {
+        "label": "How the team found the pattern",
+        "url": "https://deepmind.google/blog/exploring-the-beauty-of-pure-mathematics-in-novel-ways/"
+      }
+    ]
+  },
+  {
+    "id": "two-scribes",
+    "title": "A change of hand halfway through the Great Isaiah Scroll",
+    "summary": "Tiny differences in Hebrew handwriting support the case that two scribes shared the work of copying one of the Dead Sea Scrolls.",
+    "date": "2021-04-21",
+    "category": "Archaeology",
+    "author": "Mladen Popović, Maruf A. Dhali and Lambert Schomaker",
+    "role": "A neural network grouped recurring fragments of handwritten characters by shape. Researchers compared how often each shape appeared across the scroll and checked the result with separate measures of handwriting texture.",
+    "status": "Peer reviewed",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0249769",
+    "source": "PLOS ONE",
+    "body": [
+      "At the foot of column 27, the writer left three lines blank. The next column begins on a fresh sheet of leather sewn to the previous one. Scholars had long debated whether a second scribe took over there. To the eye, the handwriting looks remarkably consistent.",
+      "The researchers compared small sections of pen strokes throughout the scroll’s 54 columns. Individual letters varied, as anyone’s handwriting does. Across thousands of examples, the shapes favored in the first half differed slightly from those in the second.",
+      "The division fell close to the seam. The team judged two scribes with very similar handwriting the best explanation. Their names remain unknown."
+    ]
+  },
+  {
+    "id": "halicin",
+    "title": "An old drug candidate kills resistant bacteria",
+    "summary": "A molecule filed away as SU3327 turned out to have antibiotic activity. Researchers renamed it halicin and tested it in mice.",
+    "date": "2020-02-20",
+    "category": "Medicine",
+    "author": "Jonathan M. Stokes and colleagues",
+    "role": "The researchers trained a neural network on how 2,335 molecules affected E. coli growth. It ranked compounds in a drug repurposing library by their predicted antibacterial activity.",
+    "status": "Peer reviewed",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178/",
+    "source": "Cell",
+    "body": [
+      "SU3327 looked little like the antibiotics doctors already used. That made it an interesting result when a search through a collection of existing compounds flagged it as likely to stop bacteria from growing.",
+      "The compound killed a broad range of bacteria in laboratory tests. The researchers found evidence that it disrupted a difference in acidity across the bacterial membrane that cells use to harness energy.",
+      "In mice, halicin treated infections caused by two different bacteria, including a strain of Acinetobacter baumannii resistant to multiple drugs. The study left open whether people could take it safely and benefit from it."
+    ],
+    "related": [
+      {
+        "label": "Full paper at MIT",
+        "url": "https://people.csail.mit.edu/tommi/papers/Stokes_etal_Cell2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "radio-bursts",
+    "title": "72 more radio flashes from a distant galaxy",
+    "summary": "A second pass through five hours of telescope data raised the number of known bursts in that recording from 21 to 93.",
+    "date": "2018-10-23",
+    "category": "Astronomy",
+    "author": "Yunfan Gerry Zhang and colleagues",
+    "role": "A neural network scanned plots of radio frequency against time for possible bursts. Researchers checked each candidate against the delay expected as radio waves travel through space.",
+    "status": "Peer reviewed",
+    "url": "https://doi.org/10.3847/1538-4357/aadf31",
+    "source": "The Astrophysical Journal",
+    "body": [
+      "On August 26, 2017, the Green Bank Telescope spent five hours listening to a source in a distant dwarf galaxy. Astronomers already knew that the source, FRB 121102, sent out repeated flashes of radio waves. The first search counted 21.",
+      "The same recording held 72 more. One way to check a faint flash is to look at when its different frequencies arrive. On the journey through space, free electrons delay lower frequencies more than higher ones. Correct for that delay and the parts of a genuine pulse line up.",
+      "The expanded tally showed how unevenly the source fired. In the first half hour alone, the telescope caught 45 flashes, nearly half the total for the entire observation."
+    ],
+    "related": [
+      {
+        "label": "Read the open manuscript",
+        "url": "https://arxiv.org/abs/1809.03043"
+      }
+    ]
+  },
+  {
+    "id": "metallic-glass",
+    "title": "Three new families of metals that form glass",
+    "summary": "X-rays revealed mixtures of cobalt, zirconium and a third metal whose atoms settled into the disordered arrangement of glass.",
+    "date": "2018-04-13",
+    "category": "Materials",
+    "author": "Fang Ren and colleagues",
+    "role": "A machine learning model ranked combinations of three metals using past experiments and the way each sample was made. The team trained it again with measurements from the first round of tests.",
+    "status": "Peer reviewed",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5898831/",
+    "source": "Science Advances",
+    "body": [
+      "Most solid metals have atoms arranged in repeating patterns. A metallic glass lacks that long-range order. Whether a mixture forms glass can depend on both the proportions of the metals and how the sample is made.",
+      "A computer search put cobalt, vanadium and zirconium near the top of the list. The team deposited thin films with varying proportions of the three metals and scanned them with X-rays. The measurements revealed glass in a slightly different range of mixtures than predicted.",
+      "Those errors helped refine the next search. The team found two more families of metallic glass by keeping cobalt and zirconium and replacing vanadium with either titanium or iron."
+    ]
+  },
+  {
+    "id": "adam-yeast",
+    "title": "A robot links three yeast genes to one enzyme",
+    "summary": "A laboratory robot named Adam proposed a solution to a decades-old puzzle about yeast metabolism and ran experiments to test it.",
+    "date": "2009-04-03",
+    "category": "Biology",
+    "author": "Ross D. King and colleagues",
+    "role": "Adam used knowledge of yeast metabolism and similarities between proteins to propose gene functions. It chose experiments, controlled the lab equipment and analyzed small differences in growth.",
+    "status": "Peer reviewed",
+    "url": "https://doi.org/10.1126/science.1165620",
+    "source": "Science",
+    "body": [
+      "For decades, biologists knew that yeast had an enzyme called 2-aminoadipate transaminase. They had yet to pin down which gene carried the instructions for making it. Adam came up with three candidates.",
+      "The robot compared yeast strains, each missing a different gene, under several growing conditions. Its window into the cells was a beam of light. As yeast multiplied, the liquid grew cloudy and less light passed through.",
+      "The growth patterns implicated all three genes. The team reported that follow-up experiments by hand supported the finding. Across Adam’s wider investigation, the researchers counted 12 new findings among 20 proposed links. Seven were already known and one appeared to be wrong."
+    ],
+    "related": [
+      {
+        "label": "Ross King describes Adam’s experiments",
+        "url": "https://www.cs.virginia.edu/~robins/Rise_of_the_Robo_Scientists.pdf"
+      }
+    ]
+  },
+  {
+    "id": "robbins",
+    "title": "An eight-day search settles a 60-year algebra puzzle",
+    "summary": "A program at Argonne National Laboratory proved that three short rules are enough to recover the laws of Boolean algebra.",
+    "date": "1997-01-22",
+    "category": "Mathematics",
+    "author": "William McCune",
+    "role": "McCune gave his automated theorem prover EQP the equations and a target, then varied its search settings. EQP combined equations until it derived a contradiction from the assumption that the target was false.",
+    "status": "Evidence published",
+    "url": "https://ftp.mcs.anl.gov/pub/tech_reports/reports/P642.pdf",
+    "source": "Argonne National Laboratory manuscript",
+    "body": [
+      "In the 1930s, Herbert Robbins suggested a shortcut to the mathematics of true and false. He replaced one of the three equations defining Boolean algebra with a simpler one. Could some strange system obey his three rules while breaking a law of Boolean algebra?",
+      "Stephen Winker had shown how to rule out that possibility. It would be enough to prove that every system following Robbins’s rules also satisfied one particular condition. Decades after Robbins posed the problem, that step was still missing.",
+      "On October 10, 1996, a computer at Argonne found the proof. The successful search took almost eight days and used about 30 megabytes of memory. William McCune’s January 1997 manuscript describes that run and the shorter proofs that followed."
+    ],
+    "related": [
+      {
+        "label": "McCune’s original proof and search settings",
+        "url": "https://www.cs.unm.edu/~veroff/mccune/papers/robbins/"
+      },
+      {
+        "label": "The published paper",
+        "url": "https://doi.org/10.1023/A:1005843212881"
+      }
+    ]
+  },
+  {
+    "id": "meta-dendral",
+    "title": "New rules for how molecules break apart",
+    "summary": "In 1976, Stanford researchers published patterns their program had uncovered in the fragments of complex ring-shaped molecules.",
+    "date": "1976-09-01",
+    "category": "Chemistry",
+    "author": "Bruce G. Buchanan and colleagues",
+    "role": "Meta-DENDRAL worked backward from measurements of known molecules. It proposed rules for which bonds might break, searched for exceptions and revised or discarded rules that fit the evidence poorly.",
+    "status": "Peer reviewed",
+    "url": "https://doi.org/10.1021/ja00436a017",
+    "source": "Journal of the American Chemical Society",
+    "body": [
+      "A chemist can learn the structure of a molecule by breaking it into pieces. A mass spectrometer records the charged fragments as a series of peaks. To read the pattern, the chemist needs to know which parts of the molecule tend to break away together.",
+      "At Stanford, chemists taught a program called DENDRAL rules for interpreting those peaks. Writing down the rules exposed gaps in what the chemists themselves knew. The team built a second program to look for missing rules in the data.",
+      "For one family of molecules with intricate rings, chemists had only a partial account of how they broke apart. Meta-DENDRAL found distinct patterns for different branches of the family. The resulting paper gave chemists a set of predictions they could check against fresh measurements."
+    ],
+    "related": [
+      {
+        "label": "Edward Feigenbaum explains the experiment in section 3.2",
+        "url": "https://ijcai.org/proceedings/1977/231"
+      }
+    ]
+  }
+]

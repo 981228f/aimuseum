@@ -17,7 +17,7 @@ class Audit(HTMLParser):
             else:
                 assert not url.netloc and (root/url.path).exists(), value
 
-stories = sum((json.loads(Path('data',name+'.json').read_text()) for name in ['automatic','collection']),[])
+stories = sum((json.loads(Path('data',name+'.json').read_text()) for name in ['automatic','collection','origins']),[])
 assert len(stories) >= 12
 for story in stories:
     assert (root/(story['id']+'.html')).exists()
@@ -50,3 +50,29 @@ for item in index:
     assert (root/item['art']).is_file()
     assert item['id']+'.html' in archive
 print('Unified archive, source labels, artwork and search index validated')
+
+
+class Exhibits(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.reading = False
+        self.payload = ''
+    def handle_starttag(self,tag,attrs):
+        if tag == 'script' and dict(attrs).get('id')=='exhibits':
+            self.reading = True
+    def handle_data(self,value):
+        if self.reading:
+            self.payload += value
+    def handle_endtag(self,tag):
+        if tag == 'script':
+            self.reading = False
+
+atlas = Exhibits()
+atlas.feed((root/'atlas.html').read_text())
+records = json.loads(atlas.payload)
+assert len(records)==len(stories)
+assert {s['id'] for s in records} == {s['id'] for s in stories}
+assert [s['date'] for s in records] == sorted(s['date'] for s in stories)
+for story in stories:
+    assert 'atlas.html#'+story['id'] in (root/(story['id']+'.html')).read_text()
+print('Atlas matches all story IDs, dates and deep links')

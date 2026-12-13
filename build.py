@@ -5,6 +5,7 @@ from html import escape as e
 from urllib.parse import urlparse
 import json, re, shutil, os
 from scripts.plates import illustration
+from scripts.atlas import stage
 
 
 out = Path('dist')
@@ -16,6 +17,7 @@ for old in out.glob('*.html'):
 shutil.copytree('public',out,dirs_exist_ok=True)
 def load(name):
     return json.loads(Path(f'data/{name}.json').read_text())
+origins = load("origins")
 curated, auto, signals = map(load,['collection','automatic','signals'])
 # Plain-language display titles for launch papers. Keep the source text intact in data/.
 headlines = {
@@ -34,7 +36,7 @@ for record in auto + [item for item in signals if 'id' in item]:
             paragraphs[0] = re.split(r' (?:The abstract does not report|The work is a preprint|The work is a pre-print)',paragraphs[0])[0]
 # A source may support an existing story or supply a new one. No parallel feed.
 reports = [item for item in signals if 'id' in item]
-stories = sorted(curated+auto+reports,key=lambda a:a['date'],reverse=True)
+stories = sorted(curated+auto+reports+origins,key=lambda a:a['date'],reverse=True)
 lookup = {s['id']:s for s in stories}
 for item in signals:
     if 'story' not in item:
@@ -56,7 +58,13 @@ def stamp(s):
 def art(s):
     return illustration(s, out)
 def icon(name):
-    d={'theme':'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 3a9 9 0 0 0 0 18Z','search':'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6','save':'M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4Z','next':'M3 12h18m-7-7 7 7-7 7','prev':'M21 12H3m7-7-7 7 7 7','external':'M5 19 19 5M6 5h13v13','list':'M3 5h18M3 12h18M3 19h18','grid':'M3 3h7v7H3ZM14 3h7v7h-7ZM3 14h7v7H3ZM14 14h7v7h-7Z','down':'M5 9l7 7 7-7','close':'M5 5l14 14M5 19 19 5','share':'M8 12H6a4 4 0 0 0 0 8h5a4 4 0 0 0 4-4M16 12h2a4 4 0 0 0 0-8h-5a4 4 0 0 0-4 4M8 12h8'}[name]
+    d={
+        'orbit':'M19 12a7 7 0 1 1-14 0 7 7 0 0 1 14 0M5 11C-3 19 2 23 14 15S24 3 16 7',
+        'play':'M6 3l14 9L6 21Z','pause':'M8 5v14M16 5v14',
+        'download':'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5','minus':'M5 12h14','plus':'M5 12h14M12 5v14',
+        'shuffle':'M3 6h3c5 0 7 12 12 12h3m-3-3 3 3-3 3M3 18h3q2 0 4-3M14 9q2-3 4-3h3m-3-3 3 3-3 3',
+        'drag':'M4 10a9 5 0 1 1 1 5M4 6v4h4M12 11v2',
+        'theme':'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 3a9 9 0 0 0 0 18Z','search':'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6','save':'M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4Z','next':'M3 12h18m-7-7 7 7-7 7','prev':'M21 12H3m7-7-7 7 7 7','external':'M5 19 19 5M6 5h13v13','list':'M3 5h18M3 12h18M3 19h18','grid':'M3 3h7v7H3ZM14 3h7v7h-7ZM3 14h7v7H3ZM14 14h7v7h-7Z','down':'M5 9l7 7 7-7','close':'M5 5l14 14M5 19 19 5','share':'M8 12H6a4 4 0 0 0 0 8h5a4 4 0 0 0 4-4M16 12h2a4 4 0 0 0 0-8h-5a4 4 0 0 0-4 4M8 12h8'}[name]
     return f'<svg class="ic {name}" aria-hidden="true" viewBox="0 0 24 24"><path d="{d}"/></svg>'
 def save(s):
     return f'<button class="savebtn" data-save="{s["id"]}" aria-label="Save discovery" title="Save discovery">{icon("save")}</button>'
@@ -64,26 +72,18 @@ def storylink(s):
     return s['id']+'.html'
 brand='<a class="brand" href="./"><img src="mark.svg" alt="">AImuseum</a>'
 def page(name,title,body,description='A journal of scientific discoveries made with AI.',image='art/dwarf-planet.webp'):
-    nav=''.join(f'<a href="{url}" class="{"active" if name==key else ""}">{text}</a>' for key,url,text in [('index','./','Journal'),('archive','archive.html','Archive'),('about','about.html','About')])
+    nav=''.join(f'<a href="{url}" class="{"active" if name==key else ""}">{text}</a>' for key,url,text in [('index','./','Journal'),('atlas','atlas.html','Atlas'),('archive','archive.html','Archive'),('about','about.html','About')])
     file=name+'.html'
+    resources = '<link rel="stylesheet" href="atlas.css"><script defer src="sculpture.js"></script><script defer src="atlas.js"></script>' if name in ('index','atlas') else ''
     (out/file).write_text(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} · AImuseum</title><meta name="description" content="{e(description)}"><meta property="og:title" content="{e(title)}"><meta property="og:image" content="{site}{image}"><link rel="canonical" href="{site}{'' if name=='index' else file}">
-<script>try{{if(localStorage.appearance==='dark')document.documentElement.dataset.theme='dark'}}catch{{}}</script><link rel="icon" href="mark.svg"><link rel="alternate" type="application/rss+xml" href="feed.xml"><link rel="preload" href="serif.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css"><script defer src="app.js"></script><script defer src="motion.js"></script></head>
-<body data-edition="{os.getenv('EDITION','local')}"><header>{brand}<nav>{nav}</nav><div class="tools"><a aria-label="Search discoveries" title="Search discoveries" id="find" href="archive.html?search">{icon('search')}</a><a aria-label="Saved discoveries" title="Saved discoveries" href="archive.html?saved">{icon('save')}</a><button id="appearance" aria-label="Dark mode" title="Toggle appearance">{icon('theme')}</button></div></header>
+<script>try{{if(localStorage.appearance==='dark')document.documentElement.dataset.theme='dark'}}catch{{}}</script><link rel="icon" href="mark.svg"><link rel="alternate" type="application/rss+xml" href="feed.xml"><link rel="preload" href="serif.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css"><script defer src="app.js"></script><script defer src="motion.js"></script>{resources}</head>
+<body class="page-{name}" data-edition="{os.getenv('EDITION','local')}"><header>{brand}<nav>{nav}</nav><div class="tools"><a aria-label="Search discoveries" title="Search discoveries" id="find" href="archive.html?search">{icon('search')}</a><a aria-label="Saved discoveries" title="Saved discoveries" href="archive.html?saved">{icon('save')}</a><button id="appearance" aria-label="Dark mode" title="Toggle appearance">{icon('theme')}</button></div></header>
 <dialog id="finder" aria-label="Search discoveries"><form method="dialog">{icon('search')}<input id="keyword" type="search" placeholder="Search discoveries" aria-label="Search discoveries" autocomplete="off" autofocus><button type="submit" aria-label="Close search">{icon('close')}</button></form><div id="matches"></div></dialog>
 <main>{body}</main><footer>{brand}<a href="about.html">Methodology</a><a href="feed.xml">RSS</a><a href="https://github.com/981228f/aimuseum">GitHub ↗</a></footer><div id="toast" role="status"></div></body></html>''')
-def slide(s,title,dek,n):
-    return f'''<div class="slide" {'hidden' if n else ''} style="--art:url({art(s)})">
-    <div class="eyebrow"><span class="star">✳</span> Featured discovery <span class="dot">·</span> {stamp(s)}</div>
-    <h1><a href="{storylink(s)}">{e(title)}</a></h1><p>{e(dek)}</p>
-    <a class="read" href="{storylink(s)}">Read discovery {icon('next')}</a></div>'''
-byid={s['id']:s for s in stories}
-features=[('dwarf-planet','A hidden world beyond Neptune','A PhD student used Claude to find a dwarf planet candidate hiding in years of public telescope data.'),
- ('two-numbers','Two numbers that broke a conjecture','Cinna Davis and GPT Astra found a counterexample to a prediction about the roots of two polynomials.'),
- ('buried-scroll','Reading a scroll without opening it',byid['buried-scroll']['summary'])]
-slides=''.join(slide(byid[i],t,d,n) for n,(i,t,d) in enumerate(features))
-hero=f'''<section class="hero" aria-label="Featured discoveries" aria-live="polite">{slides}
-<div class="controls"><span id="count">01</span><span class="outof">/ &nbsp;03</span><button aria-label="Previous discovery" id="prev">{icon('prev')}</button><button aria-label="Next discovery" id="next">{icon('next')}</button></div></section>'''
+hero=stage(stories,icon,art)
+page('atlas','Discovery Atlas',stage(stories,icon,art,True),
+     "Explore a timeline of AI discoveries through interactive sound and sculpture.")
 def terms(s):
     return ' '.join(s[key] for key in ('id','title','category','author','summary','source','role','date')) + ' ' + ' '.join(a['label'] for a in s.get('related',[]))
 
@@ -111,7 +111,7 @@ for j,s in enumerate(stories):
     evidence = 'Original post' if 'x.com/' in s['url'] else 'Original evidence'
     source='Adapted from <a href="https://aisciencetracker.org/">AI Science Tracker</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>' if s['source']=='AI Science Tracker' else e(s['source'])
     page(s['id'],s['title'],f'''<div class="story"><div class="reading-progress"></div><div class="meta">{e(s["category"])} · {stamp(s)} · {e(s['status'])}</div><h1>{e(s["title"])}</h1>
-    <div class="by"><span>{e(s['author'])}</span>{save(s)}<button id="share" aria-label="Copy link">{icon("share")}</button></div>
+    <div class="by"><span>{e(s['author'])}</span><a class="story-atlas" href="atlas.html#{s['id']}" aria-label="Explore this in Atlas">{icon("orbit")}<b>Atlas</b></a>{save(s)}<button id="share" aria-label="Copy link">{icon("share")}</button></div>
     <figure><img src="{art(s)}" alt=""><figcaption>{cap}</figcaption></figure>
     <div class="prose">{text}<h2>What AI did</h2><p>{e(s["role"])}</p><div class="sources">{source}<a href="{safe(s['url'])}">{evidence} ↗</a>{related}</div>
     <a class="following" href="{storylink(other)}"><small>Read next →</small>{e(other["title"])}</a></div></div>''',s['summary'],art(s))
@@ -119,7 +119,7 @@ page('about','About','''<div class="sub"><h1>About AImuseum</h1><div class="pros
 <h2>How we select work</h2><p>The founding collection pairs research stories with original evidence. Automated updates check Solved Conjectures and AI Science Tracker for new results twice an hour. The journal uses source dates. The cover is a rotating selection of features.</p>
 <p>“Preprint” indicates work awaiting peer review. “Formal proof” reflects checks reported by the authors. Published evidence alone does not establish independent replication. We do not rerun the experiments.</p>
 <p>We look for posts that describe a concrete result and identify how AI contributed. A related post joins an existing story as a source. New reports carry a status label so you can distinguish the authors’ claims from independent findings.</p>
-<h2>Credits</h2><p>Cover illustration rendered with the <a href="https://svs.gsfc.nasa.gov/4720/">NASA Scientific Visualization Studio CGI Moon Kit</a>. Other graphics are abstract illustrations. Selected records adapted from <a href="https://aisciencetracker.org/">AI Science Tracker</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><p><a href="https://github.com/981228f/aimuseum/blob/main/SOURCES.md">Source policy ↗</a> · <a href="https://github.com/981228f/aimuseum/issues">Suggest a correction ↗</a></p></div></div>''')
+<h2>Discovery Atlas</h2><p>The <a href="atlas.html">Atlas</a> arranges each story by its source date. Each sculpture is an artistic interpretation. Drag to turn it, use the timeline to change exhibits and switch on sound to hear the collection.</p><h2>Credits</h2><p>The dwarf planet article features an illustration rendered with the <a href="https://svs.gsfc.nasa.gov/4720/">NASA Scientific Visualization Studio CGI Moon Kit</a>. Other graphics are abstract illustrations. Selected records adapted from <a href="https://aisciencetracker.org/">AI Science Tracker</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><p><a href="https://github.com/981228f/aimuseum/blob/main/SOURCES.md">Source policy ↗</a> · <a href="https://github.com/981228f/aimuseum/issues">Suggest a correction ↗</a></p></div></div>''')
 feed=''.join(f'<item><title>{e(s["title"])}</title><link>{site}{storylink(s)}</link><guid>{site}{storylink(s)}</guid><description>{e(s["summary"])}</description></item>' for s in stories[:50])
 (out/'feed.xml').write_text(f'<rss version="2.0"><channel><title>AImuseum</title><link>{site}</link><description>AI-assisted discoveries</description>{feed}</channel></rss>')
 (out/'version.txt').write_text(os.getenv('EDITION','local'))

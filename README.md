@@ -26,3 +26,11 @@ For another static host set SITE_URL to its canonical root before building and s
 ## Art
 
 The cover is an imagined surface rendered from NASA Scientific Visualization Studio's [CGI Moon Kit](https://svs.gsfc.nasa.gov/4720/), using LRO LOLA elevation data. Other plates are original mathematical illustrations. Inter and Instrument Serif font licenses are included in public/.
+
+## Discovery Atlas
+
+The journal cover presents five interactive pieces. Open Atlas to browse the entire collection in source-date order. Use the arrows or time slider to change exhibits, drag to rotate, pinch or press +/− to zoom, and use Play tour for a 10.5-second interval. Sound is opt-in. Each field maps to a synthesized chord. Copy a direct link with the chain icon or download a 1440 × 1800 PNG of your current view.
+
+Each exhibit is an artistic interpretation. The sculptures use 108,000 particles and eight families of forms with variations seeded by article ID. They do not depict measured geometry, orbital data or images captured by researchers. WebGL falls back to Canvas 2D, motion pauses offscreen, and reduced motion is respected. All rendering and sound synthesis happen in the browser.
+
+The static builder includes historical articles from `data/origins.json` alongside the founding collection and automated reports. The Atlas is rebuilt from the same records as the archive. Run `python3 scripts/verify.py` after building to check that the article IDs, deep links and chronology match.

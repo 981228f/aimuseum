@@ -266,7 +266,7 @@ def discover(existing, previous, today):
 
 
 def main():
-    existing = read(DATA / "collection.json") + read(DATA / "automatic.json")
+    existing = read(DATA / "collection.json") + read(DATA / "automatic.json") + read(DATA / "origins.json")
     previous = json.loads(PATH.read_text(encoding="utf-8")) if PATH.exists() else []
     candidates = list(discover(existing, previous, datetime.now(timezone.utc).date()))
     rows = merge(existing, previous, candidates)
