@@ -1,5 +1,31 @@
 [
   {
+    "id": "proof-ruzsa-uniform-progressions",
+    "title": "Ruzsa’s question on progressions in uniform sets",
+    "summary": "A subpolynomial coloring avoids two repeated pairs in any bounded progression. Uniform sets have pattern densities below every fixed power of the density for each fixed finite family of…",
+    "date": "2026-12-13",
+    "category": "Mathematics",
+    "author": "Cinna Davis and GPT-6.2 Astra",
+    "role": "The repository credits GPT-6.2 Astra as co-author. It does not assign individual proof steps to the model.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/a3ea224967052293e011aef4a379d6dfd847c0f2/results/ruzsa-uniform-progressions/",
+    "body": [
+      "A subpolynomial coloring avoids two repeated pairs in any bounded progression. Uniform sets have pattern densities below every fixed power of the density for each fixed finite family of integer patterns of common length at least four.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/a3ea224967052293e011aef4a379d6dfd847c0f2/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/a3ea224967052293e011aef4a379d6dfd847c0f2/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "science-2026-12-quantum-chemistry-informed-ai-bioorthogonal-cycloadditions",
     "title": "A quantum chemistry-informed model identifies dienes not previously used for bioorthogonal ligation",
     "summary": "A quantum chemistry-informed model provided transition-state-level energetic analysis of more than one million [4+2] Diels-Alder cycloadditions, allowing screening on predicted reactivity…",
