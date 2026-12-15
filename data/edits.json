@@ -1,0 +1,47 @@
+{
+  "openai-math-385": {
+    "title": "OpenAI proposes a proof of the $1 million Beal conjecture",
+    "summary": "Try 2⁵ + 2⁵ = 4³. The bases all share a factor of two. Can you avoid that shared prime if all three exponents are at least three?",
+    "body": [
+      "Start with 32 + 32 = 64. Write each number as a power and you get 2⁵ + 2⁵ = 4³. The exponents differ, but the three bases have something in common. Two divides every one of them.",
+      "Andrew Beal asked whether that common factor is unavoidable. Take any positive integers A, B and C, raise each to an integer power of at least three, and suppose the first two powers add up to the third. Beal predicted that some prime must divide all three bases.",
+      "If the exponents are equal, you can divide out a shared prime and repeat until there are no common factors left. Beal’s rule would then forbid the equation altogether. That gives Fermat’s Last Theorem. The hard part is letting the exponents differ.",
+      "OpenAI released four manuscripts on December 14. Its notes say the Lean proof of Beal’s conjecture follows a different argument from the paper. It does not certify the other three manuscripts. The $1 million Beal Prize is separate from Clay’s Millennium Prizes. The release makes a mathematical claim and reports no prize decision."
+    ],
+    "extra": [
+      {"label": "American Mathematical Society prize terms", "url": "https://www.ams.org/about-us/governance/council-meetings/council-minutes0114.pdf#page=92"}
+    ]
+  },
+  "openai-math-384": {
+    "title": "OpenAI proposes a proof of the Riemann hypothesis",
+    "summary": "The Riemann hypothesis puts infinitely many zeros on a single line. OpenAI reports a proof for a wider family of functions.",
+    "body": [
+      "The primes look irregular up close. Farther out, mathematicians can estimate how many lie below a given number. The error in that estimate is tied to the places where a function called the Riemann zeta function vanishes.",
+      "Think of each zero as a point on a plane. The Riemann hypothesis says that all the nontrivial ones line up vertically, exactly halfway between zero and one on the horizontal axis. A single point off that line would overturn it.",
+      "OpenAI’s December 12 release makes a wider claim about Dedekind zeta functions. Choose the rational numbers as the underlying field and the classical problem falls out as a special case. Its Lean notes explicitly include that case.",
+      "OpenAI also acknowledges earlier work using Claude. The Riemann hypothesis is a Millennium Prize Problem. A formalization and a decision by the Clay Mathematics Institute are separate milestones."
+    ],
+    "extra": [
+      {"label": "Clay Millennium Prize Problems", "url": "https://www.claymath.org/millennium-problems/"},
+      {"label": "Clay’s prize rules", "url": "https://www.claymath.org/millennium-problems/rules/"}
+    ]
+  },
+  "openai-math-383": {
+    "title": "A proposed bound for the abc conjecture",
+    "summary": "OpenAI reports a way to calculate how large a sum can grow compared with the distinct primes in the equation.",
+    "body": [
+      "Take 1 + 8 = 9. Multiply the three numbers together and you get 72. Count each prime factor just once and you get only 2 × 3 = 6. Repeated factors have squeezed a sum of nine down to a product of six.",
+      "How far can that gap stretch? The abc conjecture concerns positive whole numbers a + b = c with no shared prime factor. For any positive ε, it predicts a constant that bounds c by that constant times the product of the distinct prime factors of abc raised to 1 + ε.",
+      "OpenAI reports a way to compute the best constant to any precision for rational ε. Its release also credits an earlier announcement involving Claude. Independent review of the argument matters because the claim reaches far beyond individual examples."
+    ]
+  },
+  "openai-math-382": {
+    "title": "Can a polynomial tie π to e?",
+    "summary": "An OpenAI manuscript on Schanuel’s conjecture would rule out every nonzero polynomial with integer coefficients linking π and e.",
+    "body": [
+      "Neither π nor e is a root of a nonzero polynomial with integer coefficients. Knowing that about each number separately still leaves open what they can do together. Two transcendental numbers can have a sum as simple as zero.",
+      "If the new claim holds, there is no polynomial in two variables with integer coefficients that vanishes at π and e, apart from the zero polynomial. Even their sum and product would each have to be transcendental.",
+      "OpenAI lists this as a consequence of a proposed proof of Schanuel’s conjecture. Its December 12 release groups eight manuscripts around a method called arithmetic tensor geometry. The scope notes specify which statements the authors say they formalized."
+    ]
+  }
+}

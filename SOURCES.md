@@ -2,13 +2,19 @@
 
 AImuseum keeps editor-selected articles in `data/collection.json`. The collector writes a separate `data/automatic.json`. Automatic entries are selected from published records using rules. They have no independent replication or peer review by AImuseum. An empty update is normal.
 
-## Mathematics
+## OpenAI mathematics releases
 
-[**Solved Conjectures**](https://github.com/1337isnot1337/solved-conjectures), by [Cinna Davis](https://itsdavis.com/) and GPT-6.2 Astra, supplies titles, findings and formalization scope. Each link pins the result directory to a Git commit. The repository [catalogue](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTENTS.md#primary-sources) lists the original conjectures and their authors.
+The collector reads the [release history](https://github.com/openai/math/blob/main/history.md) and [manuscript map](https://github.com/openai/math/blob/main/CONTENTS.md) at one commit. It covers new families starting at 382 (December 12, 2026), including batches released on the same day. It uses the first dated family link, cites the first manuscript and links to the full family and any Lean scope notes. A release can precede an announcement on X. Work outside this catalogue needs another source.
+
+An **Author report** describes a claim attributed to OpenAI’s internal model. Proof scope can differ between a manuscript and its formalization. The journal makes no determination of priority, correctness or prize eligibility. The catalogue supplies the title and opening finding when it can be rendered as plain text. Editorial versions in `data/edits.json` appear only when their source record exists. Check these on corrections. The collector skips families marked withdrawn or retracted and flags missing catalogue records for investigation.
+
+## Solved Conjectures
+
+[**Solved Conjectures**](https://github.com/1337isnot1337/solved-conjectures), curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/), supplies titles, findings and formalization scope. Each link pins the result directory to a Git commit. The repository [catalogue](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTENTS.md#primary-sources) lists the original conjectures and their authors.
 
 The collector reads the ranked results, catalogue and history at one commit. It requires the completed Lean mark, a catalogue scope beginning with “Complete”, and an unambiguous dated history link. It skips entries with separate contributor credits, pending checks, conditional claims, unresolved scope or unsupported mathematical markup. The date is the earliest linked history entry the parser can date. It can differ from the first proof or the completion of formal verification.
 
-**Formal proof** means the authors report a Lean formalization within the stated scope. AImuseum does not run Lean, check whether a formal statement exactly matches the original conjecture or establish priority. Attribution to GPT-6.2 Astra is at the repository level. The specific division of work can be unknown.
+**Formal proof** means the authors report a Lean formalization within the stated scope. AImuseum does not run Lean, check whether a formal statement exactly matches the original conjecture or establish priority. The byline identifies the catalogue curators. Earlier versions credited Cinna Davis and GPT-6.2 Astra. The specific division of work can be unknown.
 
 ## Scientific papers
 
@@ -34,10 +40,10 @@ python3 scripts/collect.py
 
 To preview a fresh import, use `python3 scripts/collect.py --output /tmp/aimuseum-preview.json` with an unused file name. Subsequent runs read that file as the prior snapshot.
 
-- Each source starts with up to five entries. Later runs add up to three per source, newer than its oldest retained entry. Late additions at or below that cutoff need manual review.
+- Solved Conjectures and AI Science Tracker each start with up to five entries. Later runs add up to three per source, newer than its oldest retained entry. Late additions at or below that cutoff need manual review.
 - Curated entries take precedence on matching IDs, normalized titles, primary URLs and related publication links. Different write-ups of the same finding can escape these checks.
 - The collector checks at most 12 new or changed paper registrations per run. It reuses previously matched bylines for unchanged publication identifiers, dates and statuses. It checks the active catalogues again on every run. Corrections and withdrawals can lag upstream records.
-- A failed source keeps its previous entries while other sources can update. A sudden loss of more than a quarter of one source's records, allowing at least one removal, triggers the same protection. If both sources fail or the entire existing archive would be emptied, the command fails without replacing the file. Inspect workflow warnings for skipped metadata or removals.
+- A failed source keeps its previous entries while other sources can update. A sudden loss of more than a quarter of one source's records, allowing at least one removal, triggers the same protection. A failed source causes the separate source-health job to fail even when the rest of the edition publishes. If all three sources fail or the entire existing archive would be emptied, the command fails without replacing the file. Inspect workflow warnings for skipped metadata or removals.
 - To correct a result editorially, add a curated entry with the paper or proof link, then run the collector. Report underlying errors to the [math repository](https://github.com/1337isnot1337/solved-conjectures/issues) or [science catalogue](https://github.com/marcello-pichini/ai-science-tracker/issues).
 
 ## Solved Conjectures license

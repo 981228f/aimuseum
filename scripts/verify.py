@@ -76,3 +76,19 @@ assert [s['date'] for s in records] == sorted(s['date'] for s in stories)
 for story in stories:
     assert 'atlas.html#'+story['id'] in (root/(story['id']+'.html')).read_text()
 print('Atlas matches all story IDs, dates and deep links')
+
+cover = Exhibits()
+cover.feed(journal)
+featured = json.loads(cover.payload)
+latest = max(s["date"] for s in stories)
+assert featured[0]["date"] == latest and len(featured) == 5
+lead = featured[0]["id"]
+assert f'data-lead="{lead}"' in journal and f'id="heading" href="{lead}.html"' in journal
+assert index[0]["id"] == lead
+assert ElementTree.parse(root/'feed.xml').findtext('./channel/item/link').endswith('/'+lead+'.html')
+for s in stories:
+    assert f'data-id="{s["id"]}"' in journal
+    if s["source"] == "OpenAI Mathematics":
+        assert s["status"] == "Author report" and s["url"].endswith("/paper.pdf")
+        assert s["url"] in (root/(s["id"]+'.html')).read_text()
+print('Cover, journal, search and RSS agree on the latest discovery')

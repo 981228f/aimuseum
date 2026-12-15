@@ -41,6 +41,18 @@ class Adapters(unittest.TestCase):
         self.assertEqual([(r["id"], r["date"]) for r in rows], [("proof-yes", "2025-04-01")])
         self.assertIn("a"*40, rows[0]["url"])
 
+    def test_current_catalogue_attribution_and_credit_exclusions(self):
+        readme = ("Notes curated by OpenAI Codex and [Cinna Davis](site).\n## Results\n"
+                  "| [One](results/one/) | ✅ | [Two](results/two/) | ✅ |\n"
+                  "## Checking\n### Contributor credits\nCredit [external](results/two/)")
+        contents = "\n".join(f"| [Title](results/{s}/) | Finding. | Complete | Evidence |"
+                             for s in ("one", "two"))
+        history = "## 15 December 2026\n[One](results/one/) [Two](results/two/)"
+        with patch.object(c, "fetch", side_effect=[json.dumps({"sha": "a"*40}), readme, contents, history]):
+            rows = c.maths()
+        self.assertEqual([r["id"] for r in rows], ["proof-one"])
+        self.assertIn("curators", rows[0]["role"])
+
     def test_science_filters(self):
         wrong = [dict(title="A model launch"), dict(source_type="press release"),
                  dict(verification_status="needs verification"), dict(source_url="https://unknown.invalid/"),
@@ -81,6 +93,9 @@ class Adapters(unittest.TestCase):
 
 class Publication(unittest.TestCase):
     def setUp(self):
+        source = patch.object(c, "openai_math", side_effect=OSError("test outage"))
+        source.start()
+        self.addCleanup(source.stop)
         printer = patch("builtins.print")
         printer.start()
         self.addCleanup(printer.stop)
@@ -92,7 +107,7 @@ class Publication(unittest.TestCase):
     def test_idempotence_limits_future_dates_and_source_outage(self):
         rows = [proof(n) for n in range(1, 8)] + [proof(9) | {"date": "2900-01-01"}]
         with patch.object(c, "papers", side_effect=OSError("test outage")), patch.object(c, "maths", return_value=rows):
-            c.collect(self.output, self.curated)
+            self.assertEqual(c.collect(self.output, self.curated), [c.OPENAI, c.SCIENCE])
             original = self.output.read_bytes()
             self.assertEqual(len(c.read(self.output)), 5)
             c.collect(self.output, self.curated)

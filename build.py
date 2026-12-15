@@ -26,7 +26,11 @@ headlines = {
     'science-2026-12-specdeck-agents-nmr-taxane-c7-hydroxylation':'A second look at old spectra revises a molecule’s structure',
     'science-2026-12-rfdpoly-de-novo-rna-nucleoprotein-design':'New RNA shapes designed by AI take form in the lab',
 }
+edits = load("edits")
 for record in auto + [item for item in signals if 'id' in item]:
+    if edit := edits.get(record["id"]):
+        record.update({key: edit[key] for key in ("title", "summary", "body")})
+        record["related"].extend(edit.get("extra", []))
     if record['id'] in headlines:
         record['title'] = headlines[record['id']]
     if record['source']=='AI Science Tracker':
@@ -36,7 +40,7 @@ for record in auto + [item for item in signals if 'id' in item]:
             paragraphs[0] = re.split(r' (?:The abstract does not report|The work is a preprint|The work is a pre-print)',paragraphs[0])[0]
 # A source may support an existing story or supply a new one. No parallel feed.
 reports = [item for item in signals if 'id' in item]
-stories = sorted(curated+auto+reports+origins,key=lambda a:a['date'],reverse=True)
+stories = sorted(curated+auto+reports+origins,key=lambda a:(a['date'], a['source']=='OpenAI Mathematics'),reverse=True)
 lookup = {s['id']:s for s in stories}
 for item in signals:
     if 'story' not in item:
@@ -85,7 +89,7 @@ hero=stage(stories,icon,art)
 page('atlas','Discovery Atlas',stage(stories,icon,art,True),
      "Explore a timeline of AI discoveries through interactive sound and sculpture.")
 def terms(s):
-    return ' '.join(s[key] for key in ('id','title','category','author','summary','source','role','date')) + ' ' + ' '.join(a['label'] for a in s.get('related',[]))
+    return ' '.join(s[key] for key in ('id','title','category','author','summary','source','role','date')) + ' ' + ' '.join(a['label'] for a in s.get('related',[])) + ' ' + ' '.join(s['body'])
 
 def cards(entries,archive=False):
     opts=''.join(f'<option>{e(c)}</option>' for c in sorted({s['category'] for s in entries}))
@@ -94,12 +98,12 @@ def cards(entries,archive=False):
     result=f'''<section id="collection"><div class="bar"><h2>{label}</h2><div class="views"><label><select aria-label="Filter by field" id="field"><option value="">All fields</option>{opts}</select>{icon('down')}</label>
     <button aria-label="Grid view" aria-pressed="true" id="grid">{icon('grid')}</button><button id="list" aria-pressed="false" aria-label="List view">{icon('list')}</button></div></div>{search}<div class="cards">'''
     for s in entries:
-        tag = '<small class="report">Reported</small>' if s in reports else ''
+        tag = '<small class="report">Reported</small>' if s['status']=='Author report' else ''
         term=e(terms(s))
         result+=f'''<article data-id="{s['id']}" data-field="{e(s['category'])}" data-search="{term}">
         <a href="{storylink(s)}"><img loading="lazy" alt="" src="{art(s)}"><div><div class="meta">{e(s['category'])} <span>·</span> {stamp(s)} {tag}</div><h3>{e(s['title'])}</h3></div></a>{save(s)}</article>'''
     return result+'''</div><p id="empty" hidden>No discoveries match this search.</p><button id="more">Show more</button></section>'''
-page('index','Journal',hero+cards([a for a in stories if a!=curated[0]]))
+page('index','Journal',hero+cards(stories))
 page('archive','Archive',cards(stories,True))
 for j,s in enumerate(stories):
     related=''.join(f'<a href="{safe(a["url"])}">{e(a["label"])} ↗</a>' for a in s.get('links',s.get('related',[])))
@@ -116,8 +120,8 @@ for j,s in enumerate(stories):
     <div class="prose">{text}<h2>What AI did</h2><p>{e(s["role"])}</p><div class="sources">{source}<a href="{safe(s['url'])}">{evidence} ↗</a>{related}</div>
     <a class="following" href="{storylink(other)}"><small>Read next →</small>{e(other["title"])}</a></div></div>''',s['summary'],art(s))
 page('about','About','''<div class="sub"><h1>About AImuseum</h1><div class="prose"><p>What did we learn today with the help of AI? AImuseum collects discoveries with a traceable source and an identifiable contribution from a machine.</p>
-<h2>How we select work</h2><p>The founding collection pairs research stories with original evidence. Automated updates check Solved Conjectures and AI Science Tracker for new results twice an hour. The journal uses source dates. The cover is a rotating selection of features.</p>
-<p>“Preprint” indicates work awaiting peer review. “Formal proof” reflects checks reported by the authors. Published evidence alone does not establish independent replication. We do not rerun the experiments.</p>
+<h2>How we select work</h2><p>The founding collection pairs research stories with original evidence. The journal checks OpenAI’s mathematics manuscripts, Solved Conjectures and AI Science Tracker. Checks are scheduled twice an hour and can be delayed. The cover leads with the newest source date.</p>
+<p>“Author report” identifies a claim by its source. “Preprint” indicates work awaiting peer review. “Formal proof” reflects checks reported by the authors. Published evidence alone does not establish independent replication. We do not rerun the experiments.</p>
 <p>We look for posts that describe a concrete result and identify how AI contributed. A related post joins an existing story as a source. New reports carry a status label so you can distinguish the authors’ claims from independent findings.</p>
 <h2>Discovery Atlas</h2><p>The <a href="atlas.html">Atlas</a> arranges each story by its source date. Each sculpture is an artistic interpretation. Drag to turn it, use the timeline to change exhibits and switch on sound to hear the collection.</p><h2>Credits</h2><p>The dwarf planet article features an illustration rendered with the <a href="https://svs.gsfc.nasa.gov/4720/">NASA Scientific Visualization Studio CGI Moon Kit</a>. Other graphics are abstract illustrations. Selected records adapted from <a href="https://aisciencetracker.org/">AI Science Tracker</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><p><a href="https://github.com/981228f/aimuseum/blob/main/SOURCES.md">Source policy ↗</a> · <a href="https://github.com/981228f/aimuseum/issues">Suggest a correction ↗</a></p></div></div>''')
 feed=''.join(f'<item><title>{e(s["title"])}</title><link>{site}{storylink(s)}</link><guid>{site}{storylink(s)}</guid><description>{e(s["summary"])}</description></item>' for s in stories[:50])

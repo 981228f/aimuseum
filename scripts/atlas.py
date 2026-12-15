@@ -1,8 +1,15 @@
 """Shared journal cover and full-collection instrument."""
 import json
+from datetime import date
 from html import escape as esc
 
 FEATURES = {
+    'openai-math-385': ('The $1 million Beal conjecture',
+                        'OpenAI reports a proof of a puzzle about whole numbers. The key is a prime that three numbers must share.'),
+    'openai-math-384': ('A line through infinity',
+                        'OpenAI proposes a proof of the Riemann hypothesis, a prediction about the hidden structure of the primes.'),
+    'proof-feray-nonpower-words': ('Cycles in a shuffle',
+                                   'A result about random permutations predicts how long their cycles grow when two shuffles follow a fixed pattern.'),
     'dwarf-planet': ('A hidden world beyond Neptune',
                      'A PhD student used Claude to find a dwarf planet candidate hiding in years of public telescope data.'),
     'hypercube': ('A cube hiding in a network',
@@ -16,8 +23,12 @@ FEATURES = {
 }
 
 def stage(stories, icon, art, full=False):
-    by_id = {s['id']:s for s in stories}
-    selection = sorted(stories,key=lambda s:s['date']) if full else [by_id[key] for key in FEATURES]
+    # Keep the two freshest reports visible alongside a mix of disciplines.
+    selection = list(stories[:2])
+    for item in stories[2:]:
+        if item['category'] not in {s['category'] for s in selection}:
+            selection.append(item)
+    selection = sorted(stories,key=lambda s:s['date']) if full else (selection + [s for s in stories if s not in selection])[:5]
     records = []
     for item in selection:
         row = {key:item[key] for key in ('id','title','category','date','summary','status')}
@@ -26,9 +37,11 @@ def stage(stories, icon, art, full=False):
             row['title'],row['summary'] = FEATURES[row['id']]
         records.append(row)
     payload = json.dumps(records, ensure_ascii=False).replace('<',r'\u003c')
-    first = list(FEATURES)[0]
-    title,summary = FEATURES[first]
+    first = stories[0]['id']
     default_index = next(i for i, row in enumerate(records) if row['id']==first)
+    lead = records[default_index]
+    title,summary = lead['title'],lead['summary']
+    stamp = date.fromisoformat(lead['date']).strftime('%b %-d, %Y')
     cover_link = f'<a class="atlas-go" href="atlas.html#{first}">{icon("orbit")} Enter Atlas</a>'
     timeline = f'''<section class="chronology" aria-label="Discovery timeline">
      <div class="track-label"><button id="tour" title="Play a guided tour">{icon("play")} <span>Play tour</span></button>
@@ -37,7 +50,7 @@ def stage(stories, icon, art, full=False):
      <div class="years"><span>{records[0]['date'][:4]}</span><span>{len(records)} discoveries</span><span>{records[-1]['date'][:4]}</span></div>
     </section>'''
     return f'''<section class="exhibit {'whole' if full else 'cover'}" aria-label="{'Discovery Atlas' if full else 'Featured discoveries'}">
-    <script type="application/json" id="exhibits">{payload}</script>
+    <script type="application/json" id="exhibits" data-lead="{first}">{payload}</script>
     <div class="stage">
       <div class="sky"><canvas id="sky" aria-hidden="true"></canvas></div>
       <div class="model">
@@ -46,7 +59,7 @@ def stage(stories, icon, art, full=False):
       </div>
       <div class="story-panel">
         <div class="facts" aria-live="polite" aria-atomic="true">
-          <div class="eyebrow"><span class="star" aria-hidden="true">✳</span> <span id="discipline">Astronomy</span><span>·</span><time id="when">Dec 8, 2026</time></div>
+          <div class="eyebrow"><span class="star" aria-hidden="true">✳</span> <span id="discipline">{esc(lead["category"])}</span><span>·</span><time id="when" datetime="{lead["date"]}">{stamp}</time></div>
           <h1><a id="heading" href="{first}.html">{esc(title)}</a></h1><p id="dek">{esc(summary)}</p>
         </div>
         <div class="enter"><a class="read" href="{first}.html">Read discovery {icon("next")}</a>

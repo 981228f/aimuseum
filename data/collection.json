@@ -75,6 +75,30 @@
     ]
   },
   {
+    "id": "navier-stokes",
+    "title": "A vortex that breaks the equations of fluid motion",
+    "summary": "OpenAI reports that a smooth force can set a fluid spinning so fast that the Navier–Stokes equations lose their smooth solution in finite time.",
+    "date": "2026-09-08",
+    "category": "Mathematics",
+    "author": "OpenAI",
+    "role": "OpenAI says its internal model developed the mathematical argument and a formal version in Lean. Researchers split the search across different versions of the problem.",
+    "status": "Author report",
+    "url": "https://openai.com/index/navier-stokes-solution/",
+    "source": "OpenAI",
+    "body": [
+      "Start with a fluid at rest. Apply a force that changes smoothly. Viscosity tends to even out sharp differences in speed. Can the flow still become singular in a finite amount of time?",
+      "OpenAI describes a vortex that stretches and winds inward. As the fastest part of the flow gets faster, it occupies less and less space. That lets the total energy stay finite even as the speed grows without bound.",
+      "The distinction matters. An infinite speed in the equations signals the limit of a mathematical description. It would be a mistake to expect a real fluid to move infinitely fast.",
+      "The construction uses an external force, which the Clay Millennium Prize formulation allows. What happens without that force is a separate question."
+    ],
+    "related": [
+      {
+        "label": "Clay’s statement on Navier–Stokes",
+        "url": "https://www.claymath.org/news/navier-stokes-announcement/"
+      }
+    ]
+  },
+  {
     "id": "whale-birth",
     "title": "Sperm whales took turns lifting a newborn",
     "summary": "Two family lines that usually kept apart while feeding came together around a calf. Drone footage revealed how they shared the work.",

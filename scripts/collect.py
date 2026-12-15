@@ -2,6 +2,7 @@
 """Collect recent AI-assisted discoveries using only public, read-only endpoints."""
 
 import argparse
+from html import unescape
 from datetime import date, datetime, timezone
 from http.client import HTTPException
 import json
@@ -21,6 +22,7 @@ DATA = Path(__file__).resolve().parents[1] / "data"
 REPO = "1337isnot1337/solved-conjectures"
 TRACKER = "https://raw.githubusercontent.com/marcello-pichini/ai-science-tracker/main/data/discoveries.json"
 MATH = "Solved Conjectures"
+OPENAI = "OpenAI Mathematics"
 SCIENCE = "AI Science Tracker"
 FIELDS = {"biology": "Biology", "physics": "Physics", "astronomy": "Astronomy",
           "materials": "Materials", "chemistry": "Chemistry", "climate": "Earth science"}
@@ -72,16 +74,16 @@ def dates(history):
     return found
 
 
-def research_version():
+def research_version(repo=REPO):
     try:
-        sha = json.loads(fetch(f"https://api.github.com/repos/{REPO}/commits/main"))["sha"]
+        sha = json.loads(fetch(f"https://api.github.com/repos/{repo}/commits/main"))["sha"]
     except HTTPError as err:
         if err.code not in (403, 429):
             raise
         # Public Git transport still works when the anonymous REST allowance runs out.
         try:
             sha = subprocess.check_output(
-                ["git", "ls-remote", f"https://github.com/{REPO}.git", "refs/heads/main"],
+                ["git", "ls-remote", f"https://github.com/{repo}.git", "refs/heads/main"],
                 timeout=20, text=True, env={**os.environ, "GIT_TERMINAL_PROMPT": "0"}
             ).split()[0]
         except subprocess.SubprocessError as exc:
@@ -97,12 +99,20 @@ def maths():
     readme = fetch(f"{base}/README.md")
     contents = fetch(f"{base}/CONTENTS.md")
     published = dates(fetch(f"{base}/HISTORY.md"))
-    if "Cinna Davis and GPT-6.2 Astra" not in readme.split("## How to cite")[-1]:
+    if (re.search(r"curated by OpenAI Codex and \[?Cinna Davis\b", readme, re.I)
+            and "### Contributor credits" in readme):
+        author = "OpenAI Codex and Cinna Davis"
+        role = "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex."
+        credits = readme.split("### Contributor credits", 1)[1]
+    elif "Cinna Davis and GPT-6.2 Astra" in readme.partition("## How to cite")[2]:
+        author = "Cinna Davis and GPT-6.2 Astra"
+        role = "The repository credits GPT-6.2 Astra as co-author. It does not assign individual proof steps to the model."
+        credits = readme.split("## How to cite", 1)[1]
+    else:
         raise ValueError("check attribution")
     ranked = readme.split("\n## Results\n")[1].split("\n## ")[0]
     accepted = set(re.findall(rf"\(results/({SLUG})/\) \| ✅", ranked))
-    # Separate result-level contributions override the repository byline.
-    accepted.difference_update(re.findall(rf"\(results/({SLUG})/", readme.split("## How to cite")[1]))
+    accepted.difference_update(re.findall(rf"\(results/({SLUG})/", credits))
     rows = []
     for line in contents.splitlines():
         match = re.match(rf"\| \[([^\]]+)\]\(results/({SLUG})/\) \| ([^|]+) \| (Complete[^|]*) \| ", line)
@@ -117,14 +127,66 @@ def maths():
             continue
         rows.append(dict(
             id=f"proof-{slug}", title=title, summary=brief(finding), date=published[slug],
-            category="Mathematics", author="Cinna Davis and GPT-6.2 Astra",
-            role="The repository credits GPT-6.2 Astra as co-author. It does not assign individual proof steps to the model.",
+            category="Mathematics", author=author, role=role,
             status="Formal proof", source=MATH,
             url=f"https://github.com/{REPO}/tree/{sha}/results/{slug}/",
             body=[finding, f"Lean verification reported by the authors — {scope.rstrip('.')}. "
                   "The notes have not been peer reviewed. The date marks the first linked entry in the project history."],
-            related=[{"label": "Result history", "url": f"https://github.com/{REPO}/blob/{sha}/HISTORY.md"},
+            related=[{"label": "Collection credits", "url": "https://itsdavis.com/solved-conjectures/"},
+                     {"label": "Result history", "url": f"https://github.com/{REPO}/blob/{sha}/HISTORY.md"},
                      {"label": "Original problems", "url": f"https://github.com/{REPO}/blob/{sha}/CONTENTS.md#primary-sources"}]))
+    return rows
+
+
+def openai_math():
+    """One report per new research family, even for releases without a blog post."""
+    sha = research_version("openai/math")
+    base = f"https://raw.githubusercontent.com/openai/math/{sha}"
+    history = fetch(base + "/history.md")
+    contents = fetch(base + "/CONTENTS.md")
+    root = f"https://github.com/openai/math/blob/{sha}"
+    published = {}
+    for heading, section in re.findall(r"^## ([^\n]+)\n(.*?)(?=^## |\Z)", history, re.M | re.S):
+        stamp = datetime.strptime(heading.strip(), "%B %d, %Y").date()
+        for key in re.findall(r"CONTENTS\.md#family-(\d+)\b", section):
+            published[key] = min(stamp, published.get(key, stamp))
+
+    rows = []
+    # December 12 was the first release in the journal's coverage window.
+    sections = re.split(r'<a name="family-(\d+)"></a>', contents)
+    missing = {k for k in published if int(k) >= 382} - set(sections[1::2])
+    if missing:
+        raise ValueError("missing catalogue families: " + ", ".join(sorted(missing)))
+    for key, section in zip(sections[1::2], sections[2::2]):
+        if int(key) < 382:
+            continue
+        heading = section.splitlines()[0]
+        match = re.match(rf"\*\*{key}\. (.+?)\.?\*\* (.+)", heading)
+        if re.search(r"\b(withdrawn|retracted)\b", section, re.I):
+            print(f"::warning::Withholding OpenAI family {key} after withdrawal")
+            continue
+        papers = re.findall(r"\]\((preprints/[A-Za-z0-9_-]+/paper\.pdf)\)", section)
+        if not match or not papers or key not in published:
+            raise ValueError(f"check OpenAI family {key} against history and manuscript map")
+        title, detail = [unescape(re.sub(r"</?(?:i|b)>", "", part)) for part in match.groups()]
+        if len(title) > 150 or re.search(r"[<>$`\\]", title):
+            raise ValueError(f"unsupported title for OpenAI family {key}")
+        first = re.split(r"(?<=\.) ", detail, maxsplit=1)[0]
+        if not re.fullmatch(r"[^<>$`\\\[\]]{12,210}\.", first):
+            first = f"The release includes {len(papers)} {'manuscript' if len(papers) == 1 else 'manuscripts'} on {title}."
+        elif first.startswith("Proves "):
+            first = "The model proposes a proof of " + first[7:]
+        related = [dict(label="Research family", url=f"{root}/CONTENTS.md#family-{key}"),
+                   dict(label="Release history", url=f"{root}/history.md#{published[key].strftime('%B-%-d-%Y').lower()}")]
+        if f"(lean/docs/{key}.md)" in section:
+            related.append(dict(label="What Lean checks", url=f"{root}/lean/docs/{key}.md"))
+        rows.append(dict(id=f"openai-math-{key}", date=published[key].isoformat(),
+                         title=title, summary=first,
+                         category="Mathematics", author="OpenAI", source=OPENAI,
+                         role="OpenAI attributes these manuscripts to an internal model working on open mathematical problems.",
+                         status="Author report", url=f"{root}/{papers[0]}", related=related,
+                         body=[f"From OpenAI’s mathematical catalogue — {first}",
+                               "The linked manuscript is part of OpenAI’s public research collection. Formal checks can cover a narrower claim than the paper. AImuseum has not independently verified the argument."]))
     return rows
 
 
@@ -200,6 +262,10 @@ def canonical(url):
         return "arxiv:" + match[1]
     parts = urlsplit(url)
     path = parts.path.rstrip("/").lower()
+    if parts.hostname == "github.com" and path.startswith("/openai/math/"):
+        if match := re.search(r"/preprints/([^/]+)/paper\.pdf$", path):
+            return "openai-paper:" + match[1]
+        return "openai:" + path.split("/", 5)[-1] + "#" + parts.fragment
     if parts.hostname == "github.com" and path.startswith("/" + REPO + "/"):
         match = re.search(r"/results/([^/]+)", path)
         if match:
@@ -234,7 +300,7 @@ def sync(source, candidates, previous, seen, today):
         if date.fromisoformat(row["date"]) > today:
             continue
         old = previous.get(row["id"])
-        if not old and (row["date"] <= floor or added >= (3 if previous else 5)):
+        if not old and source != OPENAI and (row["date"] <= floor or added >= (3 if previous else 5)):
             continue
         keys = identities(row)
         if keys & seen:
@@ -255,7 +321,9 @@ def sync(source, candidates, previous, seen, today):
                     if not old:
                         continue
                     row = old
-        elif old and old["body"] == row["body"] and old["title"] == row["title"]:
+        elif old and all(old.get(k) == row.get(k) for k in ("title", "date", "body", "author", "role")) and (
+                canonical(row["url"]) == canonical(old["url"]) and
+                [link["label"] for link in row["related"]] == [link["label"] for link in old["related"]]):
             # Keep the exact cited commit across unrelated upstream changes.
             row.update(url=old["url"], related=old["related"])
         seen.update(keys)
@@ -282,30 +350,30 @@ def collect(output, collection=DATA / "collection.json"):
         seen.update(identities(row))
         seen.update(canonical(link["url"]) for link in (row.get("related") or []))
     current = read(output)
-    sources = {MATH: maths, SCIENCE: papers}
+    sources = {OPENAI: openai_math, MATH: maths, SCIENCE: papers}
     if any(item["source"] not in sources for item in current):
         raise ValueError("unrecognized automatic records")
     today = datetime.now(timezone.utc).date()
     merged = []
-    failures = 0
+    failures = []
     for source, load in sources.items():
         previous = {x["id"]: x for x in current if x["source"] == source}
         try:
             rows = sync(source, load(), previous, seen.copy(), today)
         except (OSError, HTTPException, LookupError, ValueError, TypeError, AttributeError) as error:
             print(f"::warning::{source} unavailable ({error}). Keeping prior records.", file=sys.stderr)
-            failures += 1
+            failures.append(source)
             rows = previous.values()
         for row in rows:
             keys = identities(row)
             if not keys & seen:
                 seen.update(keys)
                 merged.append(row)
-    if failures == len(sources):
+    if len(failures) == len(sources):
         raise RuntimeError("all discovery sources failed, archive unchanged")
     merged.sort(key=lambda x: (x["date"], x["id"]), reverse=True)
     if merged == current and output.exists():
-        return
+        return failures
     if not merged and current:
         raise RuntimeError("refusing to empty the archive")
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -314,9 +382,14 @@ def collect(output, collection=DATA / "collection.json"):
         handle.write(payload)
         os.fchmod(handle.fileno(), 0o644)
     os.replace(handle.name, output)
+    return failures
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=DATA / "automatic.json")
-    collect(parser.parse_args().output)
+    parser.add_argument("--health", type=Path, help="Write failed source names for the workflow")
+    args = parser.parse_args()
+    failed = collect(args.output)
+    if args.health:
+        args.health.write_text(", ".join(failed))

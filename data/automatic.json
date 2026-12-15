@@ -1,28 +1,182 @@
 [
   {
+    "id": "proof-feray-nonpower-words",
+    "title": "Féray’s cycle limits for positive non-power words",
+    "summary": "For any fixed positive two-letter word that is not a repetition, proves a uniform marked-cycle limit and joint Poisson–Dirichlet(1) convergence of the ranked normalized lengths.",
+    "date": "2026-12-14",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/dadaaae8c4a91f953740c790566281c5850c27d4/results/feray-nonpower-words/",
+    "body": [
+      "For any fixed positive two-letter word that is not a repetition, proves a uniform marked-cycle limit and joint Poisson–Dirichlet(1) convergence of the ranked normalized lengths. No general claim of total-variation mixing.",
+      "Lean verification reported by the authors — Complete Lean verification of both positive-word limits, including convergence in the sum norm. A written supplement gives the joint cycle law for free-group words including inverses and powers. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "openai-math-385",
+    "date": "2026-12-14",
+    "title": "Beal’s conjecture and powerful progressions",
+    "summary": "The model proposes a proof of Beal’s conjecture.",
+    "category": "Mathematics",
+    "author": "OpenAI",
+    "source": "OpenAI Mathematics",
+    "role": "OpenAI attributes these manuscripts to an internal model working on open mathematical problems.",
+    "status": "Author report",
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+    "related": [
+      {
+        "label": "Research family",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/CONTENTS.md#family-385"
+      },
+      {
+        "label": "Release history",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/history.md#december-14-2026"
+      },
+      {
+        "label": "What Lean checks",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md"
+      }
+    ],
+    "body": [
+      "From OpenAI’s mathematical catalogue — The model proposes a proof of Beal’s conjecture.",
+      "The linked manuscript is part of OpenAI’s public research collection. Formal checks can cover a narrower claim than the paper. AImuseum has not independently verified the argument."
+    ]
+  },
+  {
     "id": "proof-ruzsa-uniform-progressions",
     "title": "Ruzsa’s question on progressions in uniform sets",
     "summary": "A subpolynomial coloring avoids two repeated pairs in any bounded progression. Uniform sets have pattern densities below every fixed power of the density for each fixed finite family of…",
     "date": "2026-12-13",
     "category": "Mathematics",
-    "author": "Cinna Davis and GPT-6.2 Astra",
-    "role": "The repository credits GPT-6.2 Astra as co-author. It does not assign individual proof steps to the model.",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
     "status": "Formal proof",
     "source": "Solved Conjectures",
-    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/a3ea224967052293e011aef4a379d6dfd847c0f2/results/ruzsa-uniform-progressions/",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/dadaaae8c4a91f953740c790566281c5850c27d4/results/ruzsa-uniform-progressions/",
     "body": [
       "A subpolynomial coloring avoids two repeated pairs in any bounded progression. Uniform sets have pattern densities below every fixed power of the density for each fixed finite family of integer patterns of common length at least four.",
       "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
     ],
     "related": [
       {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
         "label": "Result history",
-        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/a3ea224967052293e011aef4a379d6dfd847c0f2/HISTORY.md"
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/HISTORY.md"
       },
       {
         "label": "Original problems",
-        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/a3ea224967052293e011aef4a379d6dfd847c0f2/CONTENTS.md#primary-sources"
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/CONTENTS.md#primary-sources"
       }
+    ]
+  },
+  {
+    "id": "openai-math-384",
+    "date": "2026-12-12",
+    "title": "The extended Riemann hypothesis for Dedekind zeta functions",
+    "summary": "The model proposes a proof of the Riemann hypothesis and extends it to every number field.",
+    "category": "Mathematics",
+    "author": "OpenAI",
+    "source": "OpenAI Mathematics",
+    "role": "OpenAI attributes these manuscripts to an internal model working on open mathematical problems.",
+    "status": "Author report",
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
+    "related": [
+      {
+        "label": "Research family",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/CONTENTS.md#family-384"
+      },
+      {
+        "label": "Release history",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/history.md#december-12-2026"
+      },
+      {
+        "label": "What Lean checks",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/384.md"
+      }
+    ],
+    "body": [
+      "From OpenAI’s mathematical catalogue — The model proposes a proof of the Riemann hypothesis and extends it to every number field.",
+      "The linked manuscript is part of OpenAI’s public research collection. Formal checks can cover a narrower claim than the paper. AImuseum has not independently verified the argument."
+    ]
+  },
+  {
+    "id": "openai-math-383",
+    "date": "2026-12-12",
+    "title": "Diophantine problems",
+    "summary": "The model proposes a proof of the abc conjecture over every number field and an effective form of Vojta’s truncated height conjecture.",
+    "category": "Mathematics",
+    "author": "OpenAI",
+    "source": "OpenAI Mathematics",
+    "role": "OpenAI attributes these manuscripts to an internal model working on open mathematical problems.",
+    "status": "Author report",
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "related": [
+      {
+        "label": "Research family",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/CONTENTS.md#family-383"
+      },
+      {
+        "label": "Release history",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/history.md#december-12-2026"
+      },
+      {
+        "label": "What Lean checks",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/383.md"
+      }
+    ],
+    "body": [
+      "From OpenAI’s mathematical catalogue — The model proposes a proof of the abc conjecture over every number field and an effective form of Vojta’s truncated height conjecture.",
+      "The linked manuscript is part of OpenAI’s public research collection. Formal checks can cover a narrower claim than the paper. AImuseum has not independently verified the argument."
+    ]
+  },
+  {
+    "id": "openai-math-382",
+    "date": "2026-12-12",
+    "title": "Arithmetic tensor geometry, periods and transcendence",
+    "summary": "The model proposes a proof of Schanuel’s conjecture over ℂ and its p-adic analogue for every prime.",
+    "category": "Mathematics",
+    "author": "OpenAI",
+    "source": "OpenAI Mathematics",
+    "role": "OpenAI attributes these manuscripts to an internal model working on open mathematical problems.",
+    "status": "Author report",
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf",
+    "related": [
+      {
+        "label": "Research family",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/CONTENTS.md#family-382"
+      },
+      {
+        "label": "Release history",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/history.md#december-12-2026"
+      },
+      {
+        "label": "What Lean checks",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/382.md"
+      }
+    ],
+    "body": [
+      "From OpenAI’s mathematical catalogue — The model proposes a proof of Schanuel’s conjecture over ℂ and its p-adic analogue for every prime.",
+      "The linked manuscript is part of OpenAI’s public research collection. Formal checks can cover a narrower claim than the paper. AImuseum has not independently verified the argument."
     ]
   },
   {
@@ -92,28 +246,92 @@
     "author": "Favor et al."
   },
   {
+    "id": "proof-liang-slice-period",
+    "title": "Liang’s slice-period conjecture",
+    "summary": "False: the 0.3102 three-heap slice with a fixed heap of size two has least bulk diagonal period four, not five.",
+    "date": "2026-11-27",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/dadaaae8c4a91f953740c790566281c5850c27d4/results/liang-slice-period/",
+    "body": [
+      "False: the 0.3102 three-heap slice with a fixed heap of size two has least bulk diagonal period four, not five.",
+      "Lean verification reported by the authors — Complete: the fixed-heap-two slice; the all-three-heap supplement is not formalized. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-fernandes-two-token-chromatic",
+    "title": "Fernandes et al.’s two-token chromatic conjecture",
+    "summary": "Refutes the all-graphs classification with a graph that needs six colors and whose two-token graph needs five; joins give infinitely many counterexamples of both parities.",
+    "date": "2026-11-27",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/dadaaae8c4a91f953740c790566281c5850c27d4/results/fernandes-two-token-chromatic/",
+    "body": [
+      "Refutes the all-graphs classification with a graph that needs six colors and whose two-token graph needs five; joins give infinitely many counterexamples of both parities.",
+      "Lean verification reported by the authors — Complete for the refutation of Conjecture A.1; the join family is not formalized. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "proof-wang-yang-fuss-narayana",
     "title": "Wang–Yang's Fuss–Narayana conjecture",
     "summary": "Proves total nonnegativity of all four Fuss–Narayana triangles and strict total positivity of both squares for every integer parameter at least two.",
     "date": "2026-11-26",
     "category": "Mathematics",
-    "author": "Cinna Davis and GPT-6.2 Astra",
-    "role": "The repository credits GPT-6.2 Astra as co-author. It does not assign individual proof steps to the model.",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
     "status": "Formal proof",
     "source": "Solved Conjectures",
-    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/4480a4d4a64d9e7940429b6200fd5cc80c02d958/results/wang-yang-fuss-narayana/",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/dadaaae8c4a91f953740c790566281c5850c27d4/results/wang-yang-fuss-narayana/",
     "body": [
       "Proves total nonnegativity of all four Fuss–Narayana triangles and strict total positivity of both squares for every integer parameter at least two.",
       "Lean verification reported by the authors — Complete: all six Fuss–Narayana matrices for every integer parameter at least two. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
     ],
     "related": [
       {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
         "label": "Result history",
-        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/HISTORY.md"
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/HISTORY.md"
       },
       {
         "label": "Original problems",
-        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/CONTENTS.md#primary-sources"
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/CONTENTS.md#primary-sources"
       }
     ]
   },
@@ -123,23 +341,27 @@
     "summary": "For every order at least 16, gives a noncollinear rational planar point set in which each number of incident spanned lines occurs at most twice. Two is optimal.",
     "date": "2026-11-26",
     "category": "Mathematics",
-    "author": "Cinna Davis and GPT-6.2 Astra",
-    "role": "The repository credits GPT-6.2 Astra as co-author. It does not assign individual proof steps to the model.",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
     "status": "Formal proof",
     "source": "Solved Conjectures",
-    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/4480a4d4a64d9e7940429b6200fd5cc80c02d958/results/gyarfas-planar-degree-repetition/",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/dadaaae8c4a91f953740c790566281c5850c27d4/results/gyarfas-planar-degree-repetition/",
     "body": [
       "For every order at least 16, gives a noncollinear rational planar point set in which each number of incident spanned lines occurs at most twice. Two is optimal.",
       "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
     ],
     "related": [
       {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
         "label": "Result history",
-        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/HISTORY.md"
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/HISTORY.md"
       },
       {
         "label": "Original problems",
-        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/CONTENTS.md#primary-sources"
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/CONTENTS.md#primary-sources"
       }
     ]
   },
@@ -149,23 +371,27 @@
     "summary": "False. Player 1 can win on the 14-vertex ladder by opening at column two; that single grid refutes the conjecture that Player 2 wins on every even rectangular grid of the stated dimensions.",
     "date": "2026-11-26",
     "category": "Mathematics",
-    "author": "Cinna Davis and GPT-6.2 Astra",
-    "role": "The repository credits GPT-6.2 Astra as co-author. It does not assign individual proof steps to the model.",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
     "status": "Formal proof",
     "source": "Solved Conjectures",
-    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/4480a4d4a64d9e7940429b6200fd5cc80c02d958/results/fiscus-grid-game/",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/dadaaae8c4a91f953740c790566281c5850c27d4/results/fiscus-grid-game/",
     "body": [
       "False. Player 1 can win on the 14-vertex ladder by opening at column two; that single grid refutes the conjecture that Player 2 wins on every even rectangular grid of the stated dimensions.",
       "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
     ],
     "related": [
       {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
         "label": "Result history",
-        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/HISTORY.md"
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/HISTORY.md"
       },
       {
         "label": "Original problems",
-        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/CONTENTS.md#primary-sources"
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/CONTENTS.md#primary-sources"
       }
     ]
   },
@@ -175,23 +401,27 @@
     "summary": "The mean pinned count beats one third of the size by a fixed positive proportion under either hypothesis: no three collinear, or no four cocircular.",
     "date": "2026-11-26",
     "category": "Mathematics",
-    "author": "Cinna Davis and GPT-6.2 Astra",
-    "role": "The repository credits GPT-6.2 Astra as co-author. It does not assign individual proof steps to the model.",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
     "status": "Formal proof",
     "source": "Solved Conjectures",
-    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/4480a4d4a64d9e7940429b6200fd5cc80c02d958/results/erdos-general-position-pinned-distances/",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/dadaaae8c4a91f953740c790566281c5850c27d4/results/erdos-general-position-pinned-distances/",
     "body": [
       "The mean pinned count beats one third of the size by a fixed positive proportion under either hypothesis: no three collinear, or no four cocircular. The latter allows arbitrary collinearities and answers the remaining one-third question in Problem 654.",
       "Lean verification reported by the authors — Complete Lean verification. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
     ],
     "related": [
       {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
         "label": "Result history",
-        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/HISTORY.md"
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/HISTORY.md"
       },
       {
         "label": "Original problems",
-        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/CONTENTS.md#primary-sources"
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/CONTENTS.md#primary-sources"
       }
     ]
   },
@@ -201,23 +431,27 @@
     "summary": "Full-support transportation polytopes can have Ehrhart numerators with nonreal roots. The displayed family has an unbounded number of nonreal roots.",
     "date": "2026-11-26",
     "category": "Mathematics",
-    "author": "Cinna Davis and GPT-6.2 Astra",
-    "role": "The repository credits GPT-6.2 Astra as co-author. It does not assign individual proof steps to the model.",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
     "status": "Formal proof",
     "source": "Solved Conjectures",
-    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/4480a4d4a64d9e7940429b6200fd5cc80c02d958/results/alexandersson-transportation/",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/dadaaae8c4a91f953740c790566281c5850c27d4/results/alexandersson-transportation/",
     "body": [
       "Full-support transportation polytopes can have Ehrhart numerators with nonreal roots. The displayed family has an unbounded number of nonreal roots.",
       "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
     ],
     "related": [
       {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
         "label": "Result history",
-        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/HISTORY.md"
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/HISTORY.md"
       },
       {
         "label": "Original problems",
-        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/CONTENTS.md#primary-sources"
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/CONTENTS.md#primary-sources"
       }
     ]
   },

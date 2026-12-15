@@ -11,7 +11,7 @@
   const format = new Intl.DateTimeFormat('en-US', {month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
   let current = -1, stopped = reduced.matches, onscreen = true, timer, engine;
   let audio, bus, sound = false, lastNote = 0;
-  const initial = () => Math.max(0, records.findIndex(s => s.id === (full && location.hash ? location.hash.slice(1) : 'dwarf-planet')));
+  const initial = () => Math.max(0, records.findIndex(s => s.id === (full && location.hash ? location.hash.slice(1) : el('#exhibits').dataset.lead)));
   // A sparse, quiet synthesized chord. No sound or audio context until requested.
   function ring() {
     if (!sound || document.hidden || performance.now()-lastNote < 150) return;
@@ -312,7 +312,7 @@
   try {engine = window.createSculpture(canvas)} catch {
     root.classList.add('static-art');
     engine=null;
-    canvas.style.background = 'url(art/dwarf-planet.webp) 90% 0 / cover';
+    canvas.style.background = 'url(' + records[initial()].art + ') center / cover';
   }
   select(initial());
   syncMotion();

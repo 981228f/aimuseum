@@ -18,6 +18,7 @@ jobs:
       contents: write
       actions: read
     outputs:
+      failed_sources: ${{ steps.refresh.outputs.failed_sources }}
       publish: ${{ steps.check.outputs.publish }}
       edition: ${{ steps.check.outputs.edition }}
     steps:
@@ -25,9 +26,11 @@ jobs:
         with:
           ref: main
       - name: Refresh independent feeds
+        id: refresh
         if: github.event_name != 'push'
         run: |
-          python3 scripts/collect.py
+          python3 scripts/collect.py --health "$RUNNER_TEMP/failed-sources"
+          echo "failed_sources=$(cat "$RUNNER_TEMP/failed-sources")" >> "$GITHUB_OUTPUT"
           python3 scripts/signals.py
       - name: Validate and record edition
         id: check
@@ -53,6 +56,18 @@ jobs:
         with:
           name: journal-${{ github.run_id }}-${{ github.run_attempt }}
           path: dist
+  source-health:
+    needs: edition
+    if: needs.edition.outputs.failed_sources != ''
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Report incomplete refresh without blocking other discoveries
+        env:
+          FAILED: ${{ needs.edition.outputs.failed_sources }}
+        run: |
+          echo "::error::Kept previous records for $FAILED. Inspect Refresh independent feeds."
+          exit 1
   publish:
     needs: edition
     if: needs.edition.outputs.publish == 'yes'
