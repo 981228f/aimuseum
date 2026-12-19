@@ -396,6 +396,36 @@
     ]
   },
   {
+    "id": "proof-dallara-dumitrescu-cube-covering",
+    "title": "Dall’Ara–Dumitrescu’s higher-dimensional cube covering question",
+    "summary": "In every dimension at least three, an explicit family of homothetic cubes forces the disjoint fraction strictly below the reciprocal of two to the dimension.",
+    "date": "2026-11-27",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/d1f6b6026bf600cc730547dfcf244f7b195c28ce/results/dallara-dumitrescu-cube-covering/",
+    "body": [
+      "In every dimension at least three, an explicit family of homothetic cubes forces the disjoint fraction strictly below the reciprocal of two to the dimension.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/d1f6b6026bf600cc730547dfcf244f7b195c28ce/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/d1f6b6026bf600cc730547dfcf244f7b195c28ce/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "proof-wang-yang-fuss-narayana",
     "title": "Wang–Yang's Fuss–Narayana conjecture",
     "summary": "Proves total nonnegativity of all four Fuss–Narayana triangles and strict total positivity of both squares for every integer parameter at least two.",
