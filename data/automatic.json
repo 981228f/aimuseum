@@ -1,5 +1,65 @@
 [
   {
+    "id": "proof-chae-lee-large-order",
+    "title": "Chae–Lee’s vanishing exponent conjecture",
+    "summary": "The upper exponent for the number of arbitrary deletions guaranteed to leave a k-fold sumset tends to zero as k grows, uniformly over finite abelian groups.",
+    "date": "2026-12-19",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/d1f6b6026bf600cc730547dfcf244f7b195c28ce/results/chae-lee-large-order/",
+    "body": [
+      "The upper exponent for the number of arbitrary deletions guaranteed to leave a k-fold sumset tends to zero as k grows, uniformly over finite abelian groups. The proof selects a small common set of summands. It leaves the sharp exponent at fixed k open.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/d1f6b6026bf600cc730547dfcf244f7b195c28ce/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/d1f6b6026bf600cc730547dfcf244f7b195c28ce/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-linear-chord-fraction",
+    "title": "Draganić and Girão’s linear chord question",
+    "summary": "Arbitrarily high minimum degree and girth allow every cycle to have fewer chords than any prescribed positive fraction of its length, even in bipartite graphs.",
+    "date": "2026-12-18",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/d1f6b6026bf600cc730547dfcf244f7b195c28ce/results/linear-chord-fraction/",
+    "body": [
+      "Arbitrarily high minimum degree and girth allow every cycle to have fewer chords than any prescribed positive fraction of its length, even in bipartite graphs.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/d1f6b6026bf600cc730547dfcf244f7b195c28ce/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/d1f6b6026bf600cc730547dfcf244f7b195c28ce/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "proof-feray-nonpower-words",
     "title": "Féray’s cycle limits for positive non-power words",
     "summary": "For any fixed positive two-letter word that is not a repetition, proves a uniform marked-cycle limit and joint Poisson–Dirichlet(1) convergence of the ranked normalized lengths.",
@@ -86,6 +146,36 @@
       {
         "label": "Original problems",
         "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-davies-kang-occupancy",
+    "title": "Davies–Kang occupancy conjecture",
+    "summary": "Conjecture A for every finite simple graph and positive common activity. The expected size of a hard-core independent set is at least the sum of the corresponding clique occupancies at the…",
+    "date": "2026-12-12",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/d1f6b6026bf600cc730547dfcf244f7b195c28ce/results/davies-kang-occupancy/",
+    "body": [
+      "Conjecture A for every finite simple graph and positive common activity. The expected size of a hard-core independent set is at least the sum of the corresponding clique occupancies at the individual degrees. Equality characterizes disjoint unions of cliques.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/d1f6b6026bf600cc730547dfcf244f7b195c28ce/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/d1f6b6026bf600cc730547dfcf244f7b195c28ce/CONTENTS.md#primary-sources"
       }
     ]
   },
