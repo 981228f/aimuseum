@@ -1,5 +1,95 @@
 [
   {
+    "id": "proof-ulam-triple-decompositions",
+    "title": "Ulam decompositions of triple systems",
+    "summary": "Determines the order of the minimum number of corresponding isomorphic parts in the worst case for every fixed k ≥ 2 triple systems.",
+    "date": "2026-12-20",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/0f68c661018a35056d4789f3af45be8bfa3464df/results/ulam-triple-decompositions/",
+    "body": [
+      "Determines the order of the minimum number of corresponding isomorphic parts in the worst case for every fixed k ≥ 2 triple systems. Also gives sharp orders for the largest guaranteed common piece of two systems at every edge count.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/0f68c661018a35056d4789f3af45be8bfa3464df/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/0f68c661018a35056d4789f3af45be8bfa3464df/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-ulam-odd-decompositions",
+    "title": "Ulam decompositions of two odd-uniform hypergraphs",
+    "summary": "Determines the worst-case order of the number of corresponding isomorphic pieces for two systems of every fixed odd uniformity at least five.",
+    "date": "2026-12-20",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/0f68c661018a35056d4789f3af45be8bfa3464df/results/ulam-odd-decompositions/",
+    "body": [
+      "Determines the worst-case order of the number of corresponding isomorphic pieces for two systems of every fixed odd uniformity at least five. Also determines the order of the largest guaranteed common piece for each edge count.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/0f68c661018a35056d4789f3af45be8bfa3464df/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/0f68c661018a35056d4789f3af45be8bfa3464df/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-liu-mubayi-nonjump",
+    "title": "Liu–Mubayi’s conjecture on jumps below 4/9",
+    "summary": "There is a non-jump for triples in (0.33025, 0.331). Other non-jumps fill an interval of positive length in each of (0.400, 0.405) and (5/12, 3/7), and a left neighborhood of 4/9.",
+    "date": "2026-12-19",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/0f68c661018a35056d4789f3af45be8bfa3464df/results/liu-mubayi-nonjump/",
+    "body": [
+      "There is a non-jump for triples in (0.33025, 0.331). Other non-jumps fill an interval of positive length in each of (0.400, 0.405) and (5/12, 3/7), and a left neighborhood of 4/9. The first non-jump remains undetermined.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/0f68c661018a35056d4789f3af45be8bfa3464df/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/0f68c661018a35056d4789f3af45be8bfa3464df/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "proof-chae-lee-large-order",
     "title": "Chae–Lee’s vanishing exponent conjecture",
     "summary": "The upper exponent for the number of arbitrary deletions guaranteed to leave a k-fold sumset tends to zero as k grows, uniformly over finite abelian groups.",
