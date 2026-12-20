@@ -30,6 +30,36 @@
     ]
   },
   {
+    "id": "openai-math-386",
+    "date": "2026-12-19",
+    "title": "The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups",
+    "summary": "For every elliptic curve over ℚ, the rank of the group of rational points equals the order of vanishing of its L-function at 1.",
+    "category": "Mathematics",
+    "author": "OpenAI",
+    "source": "OpenAI Mathematics",
+    "role": "OpenAI attributes these manuscripts to an internal model working on open mathematical problems.",
+    "status": "Author report",
+    "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+    "related": [
+      {
+        "label": "Research family",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/CONTENTS.md#family-386"
+      },
+      {
+        "label": "Release history",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/history.md#december-19-2026"
+      },
+      {
+        "label": "What Lean checks",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md"
+      }
+    ],
+    "body": [
+      "From OpenAI’s mathematical catalogue — For every elliptic curve over ℚ, the rank of the group of rational points equals the order of vanishing of its L-function at 1.",
+      "The linked manuscript is part of OpenAI’s public research collection. Formal checks can cover a narrower claim than the paper. AImuseum has not independently verified the argument."
+    ]
+  },
+  {
     "id": "proof-linear-chord-fraction",
     "title": "Draganić and Girão’s linear chord question",
     "summary": "Arbitrarily high minimum degree and girth allow every cycle to have fewer chords than any prescribed positive fraction of its length, even in bipartite graphs.",
