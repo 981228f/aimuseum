@@ -90,6 +90,36 @@
     ]
   },
   {
+    "id": "proof-erdos-faudree-ordman-clique-ratio",
+    "title": "Erdős–Faudree–Ordman’s clique-partition ratio",
+    "summary": "The maximum edge clique partition number divided by the edge clique cover number and the squared order tends to 1/56 over all graphs with an edge.",
+    "date": "2026-12-19",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b/results/erdos-faudree-ordman-clique-ratio/",
+    "body": [
+      "The maximum edge clique partition number divided by the edge clique cover number and the squared order tends to 1/56 over all graphs with an edge. Infinitely many orders strictly exceed that limiting value.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "proof-chae-lee-large-order",
     "title": "Chae–Lee’s vanishing exponent conjecture",
     "summary": "The upper exponent for the number of arbitrary deletions guaranteed to leave a k-fold sumset tends to zero as k grows, uniformly over finite abelian groups.",
@@ -178,6 +208,58 @@
         "url": "https://github.com/1337isnot1337/solved-conjectures/blob/d1f6b6026bf600cc730547dfcf244f7b195c28ce/CONTENTS.md#primary-sources"
       }
     ]
+  },
+  {
+    "id": "proof-grekos-order-growth",
+    "title": "Plagne’s asymptotic typical order problem",
+    "summary": "Grekos’s typical order S(h) is asymptotic to 2h. The only possibilities for h ≥ 3 are 2h − 2 and 2h − 1.",
+    "date": "2026-12-18",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b/results/grekos-order-growth/",
+    "body": [
+      "Grekos’s typical order S(h) is asymptotic to 2h. The only possibilities for h ≥ 3 are 2h − 2 and 2h − 1. Individual orders from h through 2h − 2 can be prescribed on the marks, and simultaneous removal gives the maximum prescribed order.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "science-2026-12-unclamp-ces2-acylcarnitine-hydrolase",
+    "title": "Machine learning links mouse Ces2h and human CES2 to previously unknown acylcarnitine hydrolysis",
+    "summary": "UnCLAMP used LASSO regression to link proteins to unidentified metabolite signals from liver and brown fat in outbred mice.",
+    "date": "2026-12-15",
+    "category": "Biology",
+    "source": "AI Science Tracker",
+    "url": "https://doi.org/10.64898/2026.12.11.773308",
+    "role": "UnCLAMP used regularized regression to select proteins whose abundances predicted metabolite features and linked mouse Ces2h to a metabolite cluster that contained dicarboxylic acylcarnitines.",
+    "status": "Preprint",
+    "body": [
+      "UnCLAMP used LASSO regression to link proteins to unidentified metabolite signals from liver and brown fat in outbred mice. It nominated 37,953 protein–feature associations across 2,641 metabolite mass features. The associations linked mouse Ces2h to dicarboxylic acylcarnitines. Cells expressing Ces2h depleted labeled adipoylcarnitine and released labeled free carnitine, supporting an acylcarnitine hydrolase role. Comparative experiments found that human CES2 preferentially hydrolyzed medium-chain monocarboxylic acylcarnitines. Most associations in the resource remain predictions.",
+      "Most protein–metabolite associations are predictions. The enzyme assays used cultured cells, and the physiological contribution of human CES2 to acylcarnitine turnover remains unestablished."
+    ],
+    "related": [
+      {
+        "label": "AI Science Tracker evidence",
+        "url": "https://aisciencetracker.org/share/2026-12-unclamp-ces2-acylcarnitine-hydrolase.html"
+      }
+    ],
+    "author": "Zhang et al."
   },
   {
     "id": "proof-feray-nonpower-words",
