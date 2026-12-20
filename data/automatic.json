@@ -271,10 +271,10 @@
     "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
     "status": "Formal proof",
     "source": "Solved Conjectures",
-    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/dadaaae8c4a91f953740c790566281c5850c27d4/results/feray-nonpower-words/",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/7afeac4f7834903b1734cba57786fae267d61f31/results/feray-nonpower-words/",
     "body": [
       "For any fixed positive two-letter word that is not a repetition, proves a uniform marked-cycle limit and joint Poisson–Dirichlet(1) convergence of the ranked normalized lengths. No general claim of total-variation mixing.",
-      "Lean verification reported by the authors — Complete Lean verification of both positive-word limits, including convergence in the sum norm. A written supplement gives the joint cycle law for free-group words including inverses and powers. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+      "Lean verification reported by the authors — Complete Lean verification of both positive-word limits, including convergence in the sum norm. Lean also proves the joint ranked limit, separation from short-cycle counts and the prescribed-label limit for nonidentity free-group words. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
     ],
     "related": [
       {
@@ -283,11 +283,11 @@
       },
       {
         "label": "Result history",
-        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/HISTORY.md"
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/7afeac4f7834903b1734cba57786fae267d61f31/HISTORY.md"
       },
       {
         "label": "Original problems",
-        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/CONTENTS.md#primary-sources"
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/7afeac4f7834903b1734cba57786fae267d61f31/CONTENTS.md#primary-sources"
       }
     ]
   },
