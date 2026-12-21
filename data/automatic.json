@@ -1,5 +1,95 @@
 [
   {
+    "id": "proof-odd-linear-equations",
+    "title": "Dong–Mani–Pham–Tidor’s odd-length conjecture",
+    "summary": "Every homogeneous equation of odd length at least three with nonzero integer coefficients of both signs is uncommon on the integers.",
+    "date": "2026-12-21",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/348235d9c3023daebedba97fc94fd246046b226a/results/odd-linear-equations/",
+    "body": [
+      "Every homogeneous equation of odd length at least three with nonzero integer coefficients of both signs is uncommon on the integers. One balanced coloring beats all individual random benchmarks for any fixed finite list of these equations.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/348235d9c3023daebedba97fc94fd246046b226a/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/348235d9c3023daebedba97fc94fd246046b226a/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-costello-elvin-interval-limit",
+    "title": "Costello–Elvin’s interval Ramsey multiplicity limit",
+    "summary": "The minimum monochromatic proportion converges. For any fixed palette and finite list of homogeneous integer systems, all attainable color-pattern distributions converge as sets to the…",
+    "date": "2026-12-21",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/348235d9c3023daebedba97fc94fd246046b226a/results/costello-elvin-interval-limit/",
+    "body": [
+      "The minimum monochromatic proportion converges. For any fixed palette and finite list of homogeneous integer systems, all attainable color-pattern distributions converge as sets to the closure of the distributions from finite residue tables on subintervals.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/348235d9c3023daebedba97fc94fd246046b226a/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/348235d9c3023daebedba97fc94fd246046b226a/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-ceg-covering-extrema",
+    "title": "Chung–Erdős–Graham’s covering product problem",
+    "summary": "Determines both extrema of the product of the vertex and edge cover numbers at every order n ≥ r ≥ 3 without isolates.",
+    "date": "2026-12-21",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/348235d9c3023daebedba97fc94fd246046b226a/results/ceg-covering-extrema/",
+    "body": [
+      "Determines both extrema of the product of the vertex and edge cover numbers at every order n ≥ r ≥ 3 without isolates. Gives a test for equality including ties and classifies all maximizers explicitly for n−r+1 ≥ max(74, 2r²).",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/348235d9c3023daebedba97fc94fd246046b226a/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/348235d9c3023daebedba97fc94fd246046b226a/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "proof-ulam-triple-decompositions",
     "title": "Ulam decompositions of triple systems",
     "summary": "Determines the order of the minimum number of corresponding isomorphic parts in the worst case for every fixed k ≥ 2 triple systems.",
