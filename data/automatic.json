@@ -1,5 +1,65 @@
 [
   {
+    "id": "proof-simon-tricomi-wronskian",
+    "title": "Simon's Tricomi determinant conjecture",
+    "summary": "The weighted determinant has strictly negative derivative for every order and all positive parameters above Simon's staircase, including the boundary.",
+    "date": "2026-12-22",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/26f66c0342898cf3162af5593af288244276d2e1/results/simon-tricomi-wronskian/",
+    "body": [
+      "The weighted determinant has strictly negative derivative for every order and all positive parameters above Simon's staircase, including the boundary. A ratio identity gives the sign even when the first moment diverges.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/26f66c0342898cf3162af5593af288244276d2e1/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/26f66c0342898cf3162af5593af288244276d2e1/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-rohrbach-finite-bases",
+    "title": "Rohrbach’s two-stamp problem (Erdős 791)",
+    "summary": "Determines the limiting quadratic range constant by continuous convolution domination. A ratio above 0.40316 refutes the proposed value attributed to Kevin Ford.",
+    "date": "2026-12-21",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/26f66c0342898cf3162af5593af288244276d2e1/results/rohrbach-finite-bases/",
+    "body": [
+      "Determines the limiting quadratic range constant by continuous convolution domination. A ratio above 0.40316 refutes the proposed value attributed to Kevin Ford.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/26f66c0342898cf3162af5593af288244276d2e1/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/26f66c0342898cf3162af5593af288244276d2e1/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "proof-odd-linear-equations",
     "title": "Dong–Mani–Pham–Tidor’s odd-length conjecture",
     "summary": "Every homogeneous equation of odd length at least three with nonzero integer coefficients of both signs is uncommon on the integers.",
@@ -26,6 +86,36 @@
       {
         "label": "Original problems",
         "url": "https://github.com/1337isnot1337/solved-conjectures/blob/348235d9c3023daebedba97fc94fd246046b226a/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-mauldin-circle-origami",
+    "title": "Mauldin’s circle subgroup problem",
+    "summary": "Constructs a circle subgroup whose generated field has Hausdorff dimension zero in all finite powers.",
+    "date": "2026-12-21",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/26f66c0342898cf3162af5593af288244276d2e1/results/mauldin-circle-origami/",
+    "body": [
+      "Constructs a circle subgroup whose generated field has Hausdorff dimension zero in all finite powers. In every countable cover, some member meets the group in a set of lower box dimension one. For both generated rings the corresponding value is two.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/26f66c0342898cf3162af5593af288244276d2e1/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/26f66c0342898cf3162af5593af288244276d2e1/CONTENTS.md#primary-sources"
       }
     ]
   },
