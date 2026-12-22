@@ -60,6 +60,50 @@
     ]
   },
   {
+    "id": "science-2026-12-gpt-astra-gell-mann-brueckner-formula-proof",
+    "title": "GPT-6.2 Astra produces a formal proof of a 1957 electron gas formula",
+    "summary": "The Gell-Mann–Brueckner formula describes the correlation energy of a dense electron gas and is used in density functional theory.",
+    "date": "2026-12-21",
+    "category": "Physics",
+    "source": "AI Science Tracker",
+    "url": "https://arxiv.org/abs/2612.34140v1",
+    "role": "GPT-6.2 Astra generated the formal proof; other models helped the authors turn it into readable text.",
+    "status": "Preprint",
+    "body": [
+      "The Gell-Mann–Brueckner formula describes the correlation energy of a dense electron gas and is used in density functional theory. The paper proves it through its constant term with the bare Coulomb interaction and the large-system limit taken first. GPT-6.2 Astra produced the Lean 4 proof autonomously in two runs without human input during them. The density at which the formula becomes accurate is not given in usable form. The work is a preprint.",
+      "The preprint has not been peer reviewed. The argument takes the large-system limit first and gives no practical density threshold for the approximation."
+    ],
+    "related": [
+      {
+        "label": "AI Science Tracker evidence",
+        "url": "https://aisciencetracker.org/share/2026-12-gpt-astra-gell-mann-brueckner-formula-proof.html"
+      }
+    ],
+    "author": "Chen et al."
+  },
+  {
+    "id": "science-2026-12-ai-assisted-brickwork-circuits-two-designs",
+    "title": "AI completes key steps in a proof about shallow random quantum circuits",
+    "summary": "Random quantum circuits are used as efficient substitutes for fully random operations. The paper proves that brickwork circuits achieve this property at the level of second moments in…",
+    "date": "2026-12-21",
+    "category": "Physics",
+    "source": "AI Science Tracker",
+    "url": "https://arxiv.org/abs/2612.34759v1",
+    "role": "ChatGPT and Claude helped derive technical results, search the literature and write the formal proof.",
+    "status": "Preprint",
+    "body": [
+      "Random quantum circuits are used as efficient substitutes for fully random operations. The paper proves that brickwork circuits achieve this property at the level of second moments in logarithmic depth, settling the conjecture for that case. The authors had tried without AI and not reached the result. After receiving a full account of their attempts, AI completed key proof steps and suggested a useful change of basis. The case of higher moments is not addressed. The work is a preprint.",
+      "The preprint has not been peer reviewed. The proof covers second moments for brickwork circuits under a relative error criterion. Higher moments remain open."
+    ],
+    "related": [
+      {
+        "label": "AI Science Tracker evidence",
+        "url": "https://aisciencetracker.org/share/2026-12-ai-assisted-brickwork-circuits-two-designs.html"
+      }
+    ],
+    "author": "Thabet et al."
+  },
+  {
     "id": "proof-rohrbach-finite-bases",
     "title": "Rohrbach’s two-stamp problem (Erdős 791)",
     "summary": "Determines the limiting quadratic range constant by continuous convolution domination. A ratio above 0.40316 refutes the proposed value attributed to Kevin Ford.",
@@ -480,6 +524,28 @@
     ]
   },
   {
+    "id": "science-2026-12-generative-causal-testing-language-cortex",
+    "title": "AI-generated stories test what language regions of the brain respond to",
+    "summary": "Language models can predict brain responses to speech, but the reason is often unclear. Researchers used a method called generative causal testing to turn such models into short…",
+    "date": "2026-12-16",
+    "category": "Biology",
+    "source": "AI Science Tracker",
+    "url": "https://doi.org/10.1038/s41593-026-02526-3",
+    "role": "Language models predicted brain responses, summarized selectivity and wrote the test stimuli.",
+    "status": "Peer reviewed",
+    "body": [
+      "Language models can predict brain responses to speech, but the reason is often unclear. Researchers used a method called generative causal testing to turn such models into short explanations of what each brain area prefers. They then generated new stories to test those explanations in follow-up brain scans. The method explained responses at individual points and across regions, including small newly identified areas in the prefrontal cortex. The abstract does not state the number of participants.",
+      "The abstract gives no sample size or effect sizes. Brain imaging shows selective responses, not that a region is necessary for language."
+    ],
+    "related": [
+      {
+        "label": "AI Science Tracker evidence",
+        "url": "https://aisciencetracker.org/share/2026-12-generative-causal-testing-language-cortex.html"
+      }
+    ],
+    "author": "Antonello et al."
+  },
+  {
     "id": "science-2026-12-unclamp-ces2-acylcarnitine-hydrolase",
     "title": "Machine learning links mouse Ces2h and human CES2 to previously unknown acylcarnitine hydrolysis",
     "summary": "UnCLAMP used LASSO regression to link proteins to unidentified metabolite signals from liver and brown fat in outbred mice.",
@@ -528,6 +594,36 @@
       {
         "label": "Original problems",
         "url": "https://github.com/1337isnot1337/solved-conjectures/blob/9e935b7aa5cd4d26c99738d41c3c2f9f9e6c2b88/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-fpp-limit-shapes",
+    "title": "Realizable limit shapes in planar first-passage percolation",
+    "summary": "A compact convex set occurs for i.i.d. square-lattice times under the shape theorem hypotheses exactly when its support values pass finite rational tests at all precisions for one fixed…",
+    "date": "2026-12-14",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/f6279e331c75425e63388c13cc006c98a8c6967c/results/fpp-limit-shapes/",
+    "body": [
+      "A compact convex set occurs for i.i.d. square-lattice times under the shape theorem hypotheses exactly when its support values pass finite rational tests at all precisions for one fixed class index. The construction gives certified two-sided approximations to each entire class.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/f6279e331c75425e63388c13cc006c98a8c6967c/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/f6279e331c75425e63388c13cc006c98a8c6967c/CONTENTS.md#primary-sources"
       }
     ]
   },
@@ -618,6 +714,36 @@
       {
         "label": "Original problems",
         "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-tengely-ulas-zygadlo",
+    "title": "Tengely–Ulas–Zygadło’s fixed-term multiplicity conjecture",
+    "summary": "Conjecture 3.3 holds. For every arithmetic progression of term counts, the number of possible starting integers is unbounded.",
+    "date": "2026-12-12",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/f6279e331c75425e63388c13cc006c98a8c6967c/results/tengely-ulas-zygadlo/",
+    "body": [
+      "Conjecture 3.3 holds. For every arithmetic progression of term counts, the number of possible starting integers is unbounded. The proof gives a quantitative rate along a subsequence, classifies all one-omission solutions and determines the largest final index at every term count. The two remaining Erdős 261 questions are open.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/f6279e331c75425e63388c13cc006c98a8c6967c/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/f6279e331c75425e63388c13cc006c98a8c6967c/CONTENTS.md#primary-sources"
       }
     ]
   },
@@ -739,6 +865,36 @@
     "body": [
       "From OpenAI’s mathematical catalogue — The model proposes a proof of Schanuel’s conjecture over ℂ and its p-adic analogue for every prime.",
       "The linked manuscript is part of OpenAI’s public research collection. Formal checks can cover a narrower claim than the paper. AImuseum has not independently verified the argument."
+    ]
+  },
+  {
+    "id": "proof-erdos-917-critical-graphs",
+    "title": "Erdős’s nine-color critical graph conjecture",
+    "summary": "The maximum edge count in an n-vertex 9-critical graph has lower coefficient 2/5, exceeding the predicted 1/3. The construction works for every fixed k ≥ 7.",
+    "date": "2026-12-11",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/f6279e331c75425e63388c13cc006c98a8c6967c/results/erdos-917-critical-graphs/",
+    "body": [
+      "The maximum edge count in an n-vertex 9-critical graph has lower coefficient 2/5, exceeding the predicted 1/3. The construction works for every fixed k ≥ 7. The six-color problem remains separate.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/f6279e331c75425e63388c13cc006c98a8c6967c/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/f6279e331c75425e63388c13cc006c98a8c6967c/CONTENTS.md#primary-sources"
+      }
     ]
   },
   {
