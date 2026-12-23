@@ -60,6 +60,36 @@
     ]
   },
   {
+    "id": "proof-hornak-wozniak",
+    "title": "Horňák–Woźniak conjecture",
+    "summary": "Admissibility suffices for every tripod and, with the induced tripod admissible, for every four-arm tree with a one-edge arm. Three of the five arithmetic tests suffice.",
+    "date": "2026-12-22",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/771568fb6027580e55cb890dc08eb4b76682cced/results/hornak-wozniak/",
+    "body": [
+      "Admissibility suffices for every tripod and, with the induced tripod admissible, for every four-arm tree with a one-edge arm. Three of the five arithmetic tests suffice.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "proof-ferreira-simon-beta-prime",
     "title": "Ferreira–Simon's conjecture",
     "summary": "Analytic proof of the independent beta-prime self-convolution identity for every positive first shape and every second shape strictly between zero and one half.",
@@ -404,6 +434,36 @@
     ]
   },
   {
+    "id": "proof-le-qiu-order-ratio",
+    "title": "Lê–Qiu’s order ratio for cyclic groups",
+    "summary": "Problem 3. The maximum strong-to-weak order ratio is asymptotic to √(n/3). From n = 10 onwards every maximizer has two points, and no noncyclic abelian group of the same order ties.",
+    "date": "2026-12-20",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/771568fb6027580e55cb890dc08eb4b76682cced/results/le-qiu-order-ratio/",
+    "body": [
+      "Problem 3. The maximum strong-to-weak order ratio is asymptotic to √(n/3). From n = 10 onwards every maximizer has two points, and no noncyclic abelian group of the same order ties.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "proof-erdos-1032-order",
     "title": "Erdős’s minimum-degree problem for four-critical graphs",
     "summary": "The largest possible minimum degree is Θ(n/log n) for every sufficiently large order. A construction matches the quantitative bound of Ethan Yang.",
@@ -490,6 +550,36 @@
       {
         "label": "Original problems",
         "url": "https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-erdos-676-square-density",
+    "title": "Erdős’s square-modulus density question",
+    "summary": "At any set of bases with proper initial intervals, the exceptions have positive density exactly when the sum of width divided by the square of the base converges.",
+    "date": "2026-12-19",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/771568fb6027580e55cb890dc08eb4b76682cced/results/erdos-676-square-density/",
+    "body": [
+      "At any set of bases with proper initial intervals, the exceptions have positive density exactly when the sum of width divided by the square of the base converges. Includes quantitative concentration. Eventual coverage is a separate question.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/CONTENTS.md#primary-sources"
       }
     ]
   },
