@@ -60,6 +60,96 @@
     ]
   },
   {
+    "id": "proof-ferreira-simon-beta-prime",
+    "title": "Ferreira–Simon's conjecture",
+    "summary": "Analytic proof of the independent beta-prime self-convolution identity for every positive first shape and every second shape strictly between zero and one half.",
+    "date": "2026-12-22",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/c125e655cc21d04bdc4e116970cc469d899c1d7f/results/ferreira-simon-beta-prime/",
+    "body": [
+      "Analytic proof of the independent beta-prime self-convolution identity for every positive first shape and every second shape strictly between zero and one half. A quadratic hypergeometric transformation evaluates the mixing factor; a beta integral identifies the Mellin transforms on a nonempty strip. Two independent derivations passed.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/c125e655cc21d04bdc4e116970cc469d899c1d7f/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/c125e655cc21d04bdc4e116970cc469d899c1d7f/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-bell-skandera",
+    "title": "Bell–Skandera conjecture",
+    "summary": "Every real-rooted polynomial with nonnegative integer coefficients and constant term one is the face polynomial of a finite simplicial complex.",
+    "date": "2026-12-22",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/c125e655cc21d04bdc4e116970cc469d899c1d7f/results/bell-skandera/",
+    "body": [
+      "Every real-rooted polynomial with nonnegative integer coefficients and constant term one is the face polynomial of a finite simplicial complex. The written proof also gives the equivalent Mu–Welker coefficient inequalities. The Lean proof establishes the face counts directly.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/c125e655cc21d04bdc4e116970cc469d899c1d7f/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/c125e655cc21d04bdc4e116970cc469d899c1d7f/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-arista-rivero-uniqueness",
+    "title": "Arista–Rivero's uniqueness conjecture",
+    "summary": "The density equation alone identifies the law of the exponential functional. The probability measure version includes atoms and gives a uniform Laplace transform error bound.",
+    "date": "2026-12-22",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/c125e655cc21d04bdc4e116970cc469d899c1d7f/results/arista-rivero-uniqueness/",
+    "body": [
+      "The density equation alone identifies the law of the exponential functional. The probability measure version includes atoms and gives a uniform Laplace transform error bound.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/c125e655cc21d04bdc4e116970cc469d899c1d7f/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/c125e655cc21d04bdc4e116970cc469d899c1d7f/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "science-2026-12-gpt-astra-gell-mann-brueckner-formula-proof",
     "title": "GPT-6.2 Astra produces a formal proof of a 1957 electron gas formula",
     "summary": "The Gell-Mann–Brueckner formula describes the correlation energy of a dense electron gas and is used in density functional theory.",
