@@ -1264,6 +1264,36 @@
     ]
   },
   {
+    "id": "proof-liang-03123-slice",
+    "title": "Liang’s 0.3123 slice problem",
+    "summary": "Exact outcomes in the misère (1,2,x,y) slice for every pair of variable heap sizes.",
+    "date": "2026-11-27",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/3936c8bb676af3bcd0d8f643068239ce7bf85915/results/liang-03123-slice/",
+    "body": [
+      "Exact outcomes in the misère (1,2,x,y) slice for every pair of variable heap sizes.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/3936c8bb676af3bcd0d8f643068239ce7bf85915/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/3936c8bb676af3bcd0d8f643068239ce7bf85915/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "proof-fernandes-two-token-chromatic",
     "title": "Fernandes et al.’s two-token chromatic conjecture",
     "summary": "Refutes the all-graphs classification with a graph that needs six colors and whose two-token graph needs five; joins give infinitely many counterexamples of both parities.",
@@ -1320,6 +1350,66 @@
       {
         "label": "Original problems",
         "url": "https://github.com/1337isnot1337/solved-conjectures/blob/d1f6b6026bf600cc730547dfcf244f7b195c28ce/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-buys-van-den-heuvel-kang-occupancy",
+    "title": "Buys–van den Heuvel–Kang’s average-degree occupancy conjecture",
+    "summary": "In triangle-free graphs the expected size of a uniformly chosen independent set attains Shearer’s leading lower bound in terms of average degree.",
+    "date": "2026-11-27",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/3936c8bb676af3bcd0d8f643068239ce7bf85915/results/buys-van-den-heuvel-kang-occupancy/",
+    "body": [
+      "In triangle-free graphs the expected size of a uniformly chosen independent set attains Shearer’s leading lower bound in terms of average degree. The pointwise Lambert-function bound holds at every fugacity up to one and every average degree.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/3936c8bb676af3bcd0d8f643068239ce7bf85915/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/3936c8bb676af3bcd0d8f643068239ce7bf85915/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-abreu-brondani-adjacency-nordhaus-gaddum",
+    "title": "Abreu–Brondani–de Lima–Oliveira’s adjacency Nordhaus–Gaddum conjecture",
+    "summary": "The sum of a graph’s and its complement’s second adjacency eigenvalues obeys the conjectured finite bound, with equality precisely for the balanced four-block path.",
+    "date": "2026-11-27",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/3936c8bb676af3bcd0d8f643068239ce7bf85915/results/abreu-brondani-adjacency-nordhaus-gaddum/",
+    "body": [
+      "The sum of a graph’s and its complement’s second adjacency eigenvalues obeys the conjectured finite bound, with equality precisely for the balanced four-block path. The maximum Seidel spread is determined at every order.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/3936c8bb676af3bcd0d8f643068239ce7bf85915/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/3936c8bb676af3bcd0d8f643068239ce7bf85915/CONTENTS.md#primary-sources"
       }
     ]
   },
