@@ -584,6 +584,36 @@
     ]
   },
   {
+    "id": "proof-cosimple-zonotope-containment",
+    "title": "Blanco–Criado–Santos on cosimple zonotope containment",
+    "summary": "A 36-dimensional cosimple lattice zonotope with 38 generators contains no strong lonely runner zonotope of the same dimension, even up to translation.",
+    "date": "2026-12-19",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/771568fb6027580e55cb890dc08eb4b76682cced/results/cosimple-zonotope-containment/",
+    "body": [
+      "A 36-dimensional cosimple lattice zonotope with 38 generators contains no strong lonely runner zonotope of the same dimension, even up to translation. Examples minimal under full-dimensional cosimple containment exist with any generator excess of at least two.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "proof-chae-lee-large-order",
     "title": "Chae–Lee’s vanishing exponent conjecture",
     "summary": "The upper exponent for the number of arbitrary deletions guaranteed to leave a k-fold sumset tends to zero as k grows, uniformly over finite abelian groups.",
@@ -958,6 +988,36 @@
     ]
   },
   {
+    "id": "proof-bapat-gurvits-stability",
+    "title": "Eriksson’s dimension-free Bapat–Gurvits stability question",
+    "summary": "For Hermitian positive semidefinite matrices summing to the identity with trace one each, the log excess over the minimum controls the sum of squared Frobenius deviations with constant…",
+    "date": "2026-12-12",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/771568fb6027580e55cb890dc08eb4b76682cced/results/bapat-gurvits-stability/",
+    "body": [
+      "For Hermitian positive semidefinite matrices summing to the identity with trace one each, the log excess over the minimum controls the sum of squared Frobenius deviations with constant 1/50 in every dimension. The proof applies to balanced real stable polynomials.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "openai-math-384",
     "date": "2026-12-12",
     "title": "The extended Riemann hypothesis for Dedekind zeta functions",
@@ -1142,6 +1202,36 @@
       }
     ],
     "author": "Favor et al."
+  },
+  {
+    "id": "proof-plambeck-siegel-03312",
+    "title": "Plambeck–Siegel infinite quotient conjecture for 0.3312",
+    "summary": "Infinite misère quotient, with an exact outcome rule for every position of up to three heaps.",
+    "date": "2026-11-27",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/771568fb6027580e55cb890dc08eb4b76682cced/results/plambeck-siegel-03312/",
+    "body": [
+      "Infinite misère quotient, with an exact outcome rule for every position of up to three heaps.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/CONTENTS.md#primary-sources"
+      }
+    ]
   },
   {
     "id": "proof-liang-slice-period",
