@@ -1228,6 +1228,36 @@
     ]
   },
   {
+    "id": "proof-erdos-361",
+    "title": "Matijasevick’s odd-target conjecture",
+    "summary": "For each fixed positive cutoff ratio below one and all sufficiently large odd targets, the evens form the unique largest avoiding set.",
+    "date": "2026-12-11",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/41994cb0fa107ee4b79106d2a8493977cc514e57/results/erdos-361/",
+    "body": [
+      "For each fixed positive cutoff ratio below one and all sufficiently large odd targets, the evens form the unique largest avoiding set. The proof gives exact formulas and a structural theorem in a uniform range of least nondivisors. Lean covers Conjecture 9.4. The uniform extension is a written proof.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/41994cb0fa107ee4b79106d2a8493977cc514e57/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/41994cb0fa107ee4b79106d2a8493977cc514e57/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "science-2026-12-quantum-chemistry-informed-ai-bioorthogonal-cycloadditions",
     "title": "A quantum chemistry-informed model identifies dienes not previously used for bioorthogonal ligation",
     "summary": "A quantum chemistry-informed model provided transition-state-level energetic analysis of more than one million [4+2] Diels-Alder cycloadditions, allowing screening on predicted reactivity…",
@@ -1440,6 +1470,66 @@
       {
         "label": "Original problems",
         "url": "https://github.com/1337isnot1337/solved-conjectures/blob/dadaaae8c4a91f953740c790566281c5850c27d4/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-erdos-galvin-hajnal-rainbow-star-girth",
+    "title": "Erdős–Galvin–Hajnal’s rainbow-star girth problem",
+    "summary": "Disproves the arbitrarily large girth assertion for countably many edge labels. The largest possible girth is four, even when an infinite balanced biclique is excluded.",
+    "date": "2026-11-27",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/41994cb0fa107ee4b79106d2a8493977cc514e57/results/erdos-galvin-hajnal-rainbow-star-girth/",
+    "body": [
+      "Disproves the arbitrarily large girth assertion for countably many edge labels. The largest possible girth is four, even when an infinite balanced biclique is excluded.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/41994cb0fa107ee4b79106d2a8493977cc514e57/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/41994cb0fa107ee4b79106d2a8493977cc514e57/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-de-berg-sadhukhan-spieksma-one-stable-domination",
+    "title": "de Berg–Sadhukhan–Spieksma’s one-stable domination conjecture",
+    "summary": "An irrevocable one-change algorithm with the optimal linear arrival-degree order for every time prefix.",
+    "date": "2026-11-27",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/41994cb0fa107ee4b79106d2a8493977cc514e57/results/de-berg-sadhukhan-spieksma-one-stable-domination/",
+    "body": [
+      "An irrevocable one-change algorithm with the optimal linear arrival-degree order for every time prefix.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/41994cb0fa107ee4b79106d2a8493977cc514e57/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/41994cb0fa107ee4b79106d2a8493977cc514e57/CONTENTS.md#primary-sources"
       }
     ]
   },
