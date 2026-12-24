@@ -1,5 +1,65 @@
 [
   {
+    "id": "proof-rivero-tail-equivalence",
+    "title": "Rivero's tail-equivalence conjecture",
+    "summary": "For a process with Brownian noise and a smooth jump density, the ratio of the two tails has subsequential limits below 13 and above 131.",
+    "date": "2026-12-23",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/881379f2e434ec64d831e08d3cca420ffdb59c87/results/rivero-tail-equivalence/",
+    "body": [
+      "For a process with Brownian noise and a smooth jump density, the ratio of the two tails has subsequential limits below 13 and above 131. For any drifting process able to reach positive levels, the ratio stays between positive finite constants. Lean proves the failure of convergence for a compound Poisson process without Brownian noise; the general bound is not formalized.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/881379f2e434ec64d831e08d3cca420ffdb59c87/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/881379f2e434ec64d831e08d3cca420ffdb59c87/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-dukes-signed-involutions",
+    "title": "Dukes’s parity conjectures for signed involutions",
+    "summary": "Proposed proof of Conjecture 4.1(iv) and (v). Each parity of the type D statistic is unimodal in each sign sector. For type B the only failure is the known even profile at rank six.",
+    "date": "2026-12-23",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/881379f2e434ec64d831e08d3cca420ffdb59c87/results/dukes-signed-involutions/",
+    "body": [
+      "Proposed proof of Conjecture 4.1(iv) and (v). Each parity of the type D statistic is unimodal in each sign sector. For type B the only failure is the known even profile at rank six. Lean covers the type D statement, not the type B one.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/881379f2e434ec64d831e08d3cca420ffdb59c87/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/881379f2e434ec64d831e08d3cca420ffdb59c87/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "proof-simon-tricomi-wronskian",
     "title": "Simon's Tricomi determinant conjecture",
     "summary": "The weighted determinant has strictly negative derivative for every order and all positive parameters above Simon's staircase, including the boundary.",
@@ -700,6 +760,36 @@
       {
         "label": "Original problems",
         "url": "https://github.com/1337isnot1337/solved-conjectures/blob/d1f6b6026bf600cc730547dfcf244f7b195c28ce/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-grekos-typical-order",
+    "title": "Grekos’s typical order problem",
+    "summary": "Grekos’s typical order S(3) is five. At most two single deletions destroy order five in any three-term basis, and in one basis infinitely many single deletions destroy order four.",
+    "date": "2026-12-18",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/881379f2e434ec64d831e08d3cca420ffdb59c87/results/grekos-typical-order/",
+    "body": [
+      "Grekos’s typical order S(3) is five. At most two single deletions destroy order five in any three-term basis, and in one basis infinitely many single deletions destroy order four.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/881379f2e434ec64d831e08d3cca420ffdb59c87/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/881379f2e434ec64d831e08d3cca420ffdb59c87/CONTENTS.md#primary-sources"
       }
     ]
   },
