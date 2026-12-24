@@ -1384,6 +1384,36 @@
     ]
   },
   {
+    "id": "proof-gajser-mohar-polynomial-normal-cover",
+    "title": "Gajser–Mohar’s polynomial normal-cover conjecture",
+    "summary": "Gives the optimal degree of polynomial growth for every fixed clique bound in the normal-cover extremal problem.",
+    "date": "2026-11-27",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/cc50374ae9b5e7f10e1f30c32cd83a5e58bbea29/results/gajser-mohar-polynomial-normal-cover/",
+    "body": [
+      "Gives the optimal degree of polynomial growth for every fixed clique bound in the normal-cover extremal problem.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/cc50374ae9b5e7f10e1f30c32cd83a5e58bbea29/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/cc50374ae9b5e7f10e1f30c32cd83a5e58bbea29/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
     "id": "proof-fernandes-two-token-chromatic",
     "title": "Fernandes et al.’s two-token chromatic conjecture",
     "summary": "Refutes the all-graphs classification with a graph that needs six colors and whose two-token graph needs five; joins give infinitely many counterexamples of both parities.",
@@ -1440,6 +1470,66 @@
       {
         "label": "Original problems",
         "url": "https://github.com/1337isnot1337/solved-conjectures/blob/d1f6b6026bf600cc730547dfcf244f7b195c28ce/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-cameron-clow-co-diamond-path-perfect",
+    "title": "Cameron–Clow’s co-diamond path-perfect conjecture",
+    "summary": "Every co-diamond-free graph is path-perfect, with a Hamilton path in every vertex-critical induced obstruction.",
+    "date": "2026-11-27",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/cc50374ae9b5e7f10e1f30c32cd83a5e58bbea29/results/cameron-clow-co-diamond-path-perfect/",
+    "body": [
+      "Every co-diamond-free graph is path-perfect, with a Hamilton path in every vertex-critical induced obstruction.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/cc50374ae9b5e7f10e1f30c32cd83a5e58bbea29/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/cc50374ae9b5e7f10e1f30c32cd83a5e58bbea29/CONTENTS.md#primary-sources"
+      }
+    ]
+  },
+  {
+    "id": "proof-cameron-clow-claw-free-path-perfect",
+    "title": "Cameron–Clow’s claw-free path-perfect conjecture",
+    "summary": "Disproves claw-free path-perfectness and answers the exact forbidden-star question with three leaves.",
+    "date": "2026-11-27",
+    "category": "Mathematics",
+    "author": "OpenAI Codex and Cinna Davis",
+    "role": "The collection credits OpenAI Codex and Cinna Davis as curators. It does not specify which proof steps came from Codex.",
+    "status": "Formal proof",
+    "source": "Solved Conjectures",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/tree/cc50374ae9b5e7f10e1f30c32cd83a5e58bbea29/results/cameron-clow-claw-free-path-perfect/",
+    "body": [
+      "Disproves claw-free path-perfectness and answers the exact forbidden-star question with three leaves.",
+      "Lean verification reported by the authors — Complete. The notes have not been peer reviewed. The date marks the first linked entry in the project history."
+    ],
+    "related": [
+      {
+        "label": "Collection credits",
+        "url": "https://itsdavis.com/solved-conjectures/"
+      },
+      {
+        "label": "Result history",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/cc50374ae9b5e7f10e1f30c32cd83a5e58bbea29/HISTORY.md"
+      },
+      {
+        "label": "Original problems",
+        "url": "https://github.com/1337isnot1337/solved-conjectures/blob/cc50374ae9b5e7f10e1f30c32cd83a5e58bbea29/CONTENTS.md#primary-sources"
       }
     ]
   },
